@@ -13,6 +13,14 @@
 .cr th,.cr td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
 .cr td a{color:var(--tent);overflow-wrap:anywhere}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ff5a1f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="짠! 월드컵">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 </head>
 <body>
 <header class="hero mini"><div><a class="back" href="./">← 짠! 월드컵 홈</a><h1>📷 사진 출처</h1><p>후보 사진은 위키미디어 공용(Wikimedia Commons)에서 자유 라이선스로 공개된 사진을 작게 줄여서 썼어요.</p></div></header>
@@ -29,5 +37,6 @@ document.getElementById('cr').innerHTML=Object.entries(CREDITS).map(([gid,items]
   Object.entries(items).map(([n,c])=>`<tr><td>${esc(n)}</td><td>${esc(c.by||'—')}</td><td>${esc(c.lic)}</td><td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.t)}</a></td></tr>`).join('')}</tbody></table>`}).join('');
 }
 </script>
+<script src="install.js"></script>
 </body>
 </html>

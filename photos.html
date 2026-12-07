@@ -26,6 +26,14 @@ details.wc summary::-webkit-details-marker{display:none}
 .files .th img{width:100%;height:100%;object-fit:cover}
 .files .fn{overflow-wrap:anywhere}.files .ok{color:var(--soju);font-weight:700}.files .no{color:var(--mute)}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ff5a1f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="짠! 월드컵">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 </head>
 <body>
 <header class="hero mini"><div><a class="back" href="./">← 짠! 월드컵 홈</a><h1>📷 사진 관리</h1><p>사진 파일 이름을 후보 이름으로 맞추고 월드컵 폴더에 한꺼번에 올리면, 게임에서 이모지 대신 사진이 나와요.</p></div></header>
@@ -68,5 +76,6 @@ $('#list').onclick=async e=>{
  try{await navigator.clipboard.writeText(g.items.map(it=>photoName(it.n)).join('\n'));b.textContent='복사됨 ✓'}catch{b.textContent='복사 실패'}};
 }
 </script>
+<script src="install.js"></script>
 </body>
 </html>

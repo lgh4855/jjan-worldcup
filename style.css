@@ -186,3 +186,12 @@ footer a{color:var(--tent);font-weight:700}
 .how .hl,.howw .hl{display:block;text-align:left}.how .hl+.hl,.howw .hl+.hl{margin-top:4px}
 .how .hl b,.howw .hl b{display:inline-block;margin-right:6px;padding:0 6px;border-radius:6px;background:#fff3;font-weight:900;font-size:.9em}
 .howw .hl{text-align:left}
+/* 홈 화면 설치 배너 */
+#inst{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--tent);border-radius:18px;padding:10px 10px 10px 12px;box-shadow:0 8px 30px #0003;animation:instUp .35s ease}
+#inst img{width:40px;height:40px;border-radius:10px;flex:none}
+#inst p{margin:0;flex:1;font-size:14px;line-height:1.4}
+#inst .shr{display:inline-block;border:1.5px solid currentColor;border-radius:6px;padding:0 5px;font-size:12px}
+#inst button,#inst a{flex:none;background:var(--tent);color:#fff;border:0;border-radius:99px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+#inst .x{background:none;color:var(--mute);padding:6px}
+@keyframes instUp{from{transform:translateY(120%)}}
+.installcta{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 28px;max-width:420px;background:var(--soju);color:#fff;text-decoration:none;font-weight:900;border-radius:99px;padding:12px 20px}

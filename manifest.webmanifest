@@ -1,0 +1,22 @@
+{
+  "name": "짠! 월드컵",
+  "short_name": "짠! 월드컵",
+  "description": "술자리에서 다 같이 하는 이상형 월드컵",
+  "id": "./",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8ef",
+  "theme_color": "#ff5a1f",
+  "lang": "ko",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "방장 화면 공유", "url": "./sync.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "다 같이 투표", "url": "./vote.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

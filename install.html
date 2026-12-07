@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>짠! 월드컵 앱으로 설치하기</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ff5a1f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="짠! 월드컵">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.wrap{max-width:560px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 18px 40px}
+.ihead{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.ihead img{width:72px;height:72px;border-radius:18px;box-shadow:0 6px 18px #ff5a1f55}
+.ihead h1{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:30px;margin:0;line-height:1.1}
+.ihead p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.back{display:inline-block;color:var(--mute);text-decoration:none;font-size:14px;margin-bottom:14px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0 14px}
+.tabs button{font:inherit;font-weight:900;font-size:16px;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--tent);border-color:var(--tent);color:#fff}
+.note{background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:12px 14px;font-size:14px;margin:0 0 14px}
+.note b{color:var(--tent)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:10px}
+ol.steps li{counter-increment:s;position:relative;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px 12px 54px;font-size:15px}
+ol.steps li::before{content:counter(s);position:absolute;left:12px;top:11px;width:30px;height:30px;border-radius:50%;background:var(--soju);color:#fff;font-weight:900;display:grid;place-items:center}
+ol.steps small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+.k{display:inline-block;border:1.5px solid currentColor;border-radius:6px;padding:0 6px;font-size:13px;font-weight:700;white-space:nowrap}
+.big{display:block;width:100%;margin:14px 0 0;font:inherit;font-weight:900;font-size:17px;padding:14px;border:0;border-radius:99px;background:var(--tent);color:#fff;cursor:pointer}
+.done{background:var(--soju);color:#fff;border-radius:16px;padding:16px;text-align:center;font-weight:700}
+.qr{margin-top:28px;text-align:center;color:var(--mute);font-size:14px}
+.qr #qr{display:inline-block;background:#fff;padding:10px;border-radius:14px;margin-top:8px}
+.qr #qr img{display:block;width:180px;height:180px;image-rendering:pixelated}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">← 짠! 월드컵으로</a>
+  <div class="ihead">
+    <img src="icons/icon-192.png" alt="짠! 월드컵 아이콘">
+    <div><h1>앱으로 설치하기</h1><p>홈 화면에 아이콘을 두고 앱처럼 바로 열 수 있어요. 앱스토어 없이, 무료로요.</p></div>
+  </div>
+
+  <div id="already" class="done hide">🎉 지금 앱으로 열려 있어요. 이미 설치가 끝났어요!</div>
+
+  <div id="guide">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-ios" aria-selected="true">📱 아이폰</button>
+      <button role="tab" id="t-and" aria-selected="false">🤖 안드로이드</button>
+    </div>
+
+    <div id="inappNote" class="note hide">
+      <b>지금 <span id="inappName">앱 안 브라우저</span>에서 열려 있어요.</b> 여기서는 홈 화면 추가가 안 돼요.
+      아래 버튼으로 <span class="osname">Safari</span>에서 다시 열어 주세요.
+      <button class="big" id="ext" type="button">Safari에서 열기</button>
+    </div>
+
+    <section id="p-ios">
+      <ol class="steps">
+        <li><b>Safari</b>로 이 사이트를 열어요.
+          <small>카카오톡에서 링크를 눌렀다면 오른쪽 아래 <span class="k">⋯</span> 또는 <span class="k">공유</span> → "다른 브라우저로 열기"를 눌러요. 아이폰용 Chrome에서도 주소창 오른쪽 <span class="k">공유</span>로 똑같이 할 수 있어요.</small></li>
+        <li>화면 아래쪽 <span class="k">공유</span> 버튼(네모에 ↑ 화살표)을 눌러요.
+          <small>버튼이 안 보이면 아래쪽 <span class="k">⋯</span>을 누른 뒤 "공유"를 눌러요.</small></li>
+        <li>목록을 아래로 내려 <b>"홈 화면에 추가"</b>를 눌러요.
+          <small>"웹 앱으로 열기"가 보이면 켜 둔 채로 두세요.</small></li>
+        <li>오른쪽 위 <b>"추가"</b>를 누르면 끝! 홈 화면에 🍶 짠! 아이콘이 생겨요.</li>
+      </ol>
+    </section>
+
+    <section id="p-and" class="hide">
+      <button class="big hide" id="instBtn" type="button">📲 지금 바로 설치하기</button>
+      <ol class="steps" style="margin-top:14px">
+        <li><b>Chrome</b>으로 이 사이트를 열어요.
+          <small>카카오톡에서 링크를 눌렀다면 오른쪽 위 <span class="k">⋮</span> → "다른 브라우저로 열기"를 눌러요.</small></li>
+        <li>오른쪽 위 <span class="k">⋮</span> 메뉴를 눌러요.</li>
+        <li><b>"홈 화면에 추가"</b> 또는 <b>"앱 설치"</b>를 누르고, 다시 <b>"설치"</b>를 눌러요.</li>
+        <li>홈 화면에 🍶 짠! 아이콘이 생기면 끝!</li>
+      </ol>
+      <p class="note" style="margin-top:14px"><b>삼성 인터넷</b>을 쓰면 아래쪽 <span class="k">≡</span> 메뉴 → "현재 페이지 추가" → "홈 화면"을 눌러요.</p>
+    </section>
+  </div>
+
+  <div class="qr">친구 폰에 설치해 주려면 이 QR을 찍게 하세요<br><div id="qr"></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="install.js"></script>
+<script>
+(function(){
+  const J=window.JJ_INSTALL,$=s=>document.querySelector(s);
+  if(J.standalone){$('#already').classList.remove('hide');$('#guide').classList.add('hide')}
+  function tab(os){const i=os==='ios';$('#t-ios').setAttribute('aria-selected',i);$('#t-and').setAttribute('aria-selected',!i);
+    $('#p-ios').classList.toggle('hide',!i);$('#p-and').classList.toggle('hide',i);
+    $('.osname').textContent=i?'Safari':'Chrome';$('#ext').textContent=(i?'Safari':'Chrome')+'에서 열기'}
+  $('#t-ios').onclick=()=>tab('ios');$('#t-and').onclick=()=>tab('and');
+  tab(J.android?'and':'ios');
+  if(J.inapp){$('#inappNote').classList.remove('hide');$('#inappName').textContent=J.kakao?'카카오톡':'앱 안 브라우저';
+    if(J.ios&&!J.kakao)$('#ext').textContent='주소 복사하기'}
+  $('#ext').onclick=()=>J.openExternal();
+  const ib=$('#instBtn');function upd(){ib.classList.toggle('hide',!J.canPrompt)}
+  ib.onclick=()=>J.prompt().then(upd);document.addEventListener('jj-install',upd);upd();
+  try{const url=new URL('./',location.href).href;const q=qrcode(0,'M');q.addData(url);q.make();$('#qr').innerHTML=q.createImgTag(6,0)}catch(e){$('.qr').classList.add('hide')}
+})();
+</script>
+</body>
+</html>

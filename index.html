@@ -7,6 +7,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ff5a1f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="짠! 월드컵">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 </head>
 <body>
 <div id="home">
@@ -36,6 +44,7 @@
   </div>
   <h2 class="sect">폰 하나로 하기</h2>
   <main id="browser"></main>
+  <a class="installcta" href="install.html">📲 홈 화면에 앱으로 설치하기</a>
   <footer>후보 사진은 <a href="photos.html">📷 사진 관리</a>에서 넣을 수 있어요 · <a href="credits.html">사진 출처</a>. "나만의 월드컵"에서는 폰에 있는 사진으로 바로 만들 수 있어요.</footer>
 </div>
 
@@ -162,5 +171,6 @@ function openCustom(){
 custom=store.get('jjan-custom',null);
 }
 </script>
+<script src="install.js"></script>
 </body>
 </html>
