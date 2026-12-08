@@ -40,14 +40,14 @@ async function copy(t,btn){try{await navigator.clipboard.writeText(t);btn.textCo
 // 공개 서버 여러 곳에 동시에 연결해요. 네트워크마다 막히는 포트가 달라서, 하나라도 겹치면 같은 방에서 만날 수 있어요.
 function connect(c){return new Promise((res,rej)=>{
  code=c;base=`jjanwc1/room/${c}`;let done=false;cl=[];
- const t=setTimeout(()=>{if(!done){done=true;for(const x of cl)try{x.end(true)}catch{};cl=null;rej(new Error('timeout'))}},12000);
+ const t=setTimeout(()=>{if(!done){done=true;for(const x of cl)try{x.end(true)}catch{};cl=null;rej(new Error('timeout'))}},20000);
  BROKERS.forEach((url,bi)=>{
-  let c2;try{c2=mqtt.connect(url,{clientId:'jj_'+me.id+'_'+Math.random().toString(36).slice(2,6),connectTimeout:9000,reconnectPeriod:3000,clean:true,
+  let c2;try{c2=mqtt.connect(url,{clientId:'jj_'+me.id+'_'+Math.random().toString(36).slice(2,6),connectTimeout:12000,reconnectPeriod:5000,clean:true,
    will:{topic:base+'/p/'+me.id,payload:'',retain:true,qos:1}})}catch{return}
   c2.bi=bi;cl.push(c2);
   c2.on('connect',()=>{net();if(myName&&code)presence(c2);if(isHost&&S)pub('state',S,true,c2);
    c2.subscribe(base+'/#',{qos:1},err=>{if(err||done)return;done=true;clearTimeout(t);res()})});
-  c2.on('offline',net);c2.on('close',net);c2.on('error',()=>{});
+  c2.on('offline',net);c2.on('close',()=>{if(!c2.connected)c2.__failed=true;net()});c2.on('error',()=>{c2.__failed=true});
   c2.on('message',(tp,m)=>{if(cl&&cl.includes(c2)&&tp.startsWith(base+'/'))onMsg(tp.slice(base.length+1),m.toString(),bi)});
  });
 })}
@@ -103,7 +103,12 @@ async function enter(c){
  try{await connect(c)}catch{cl=null;err('실시간 서버에 연결하지 못했어요. 와이파이를 끄고 데이터로(또는 반대로) 바꾼 뒤 다시 눌러 주세요.');return}
  presence();
  if(mk)setState({v:1,host:me.id,phase:'lobby',mode:PREF||ld(localStorage,'jj-mode','sync'),drinks:{},names:{}});
- else{await wait(()=>S,7000);if(!S){leave();lobby('방을 찾지 못했어요. 코드가 맞는지, 방장 폰에서 방이 열려 있는지 확인해 주세요. 계속 안 되면 방장과 같은 와이파이로 바꿔 보세요.');return}}
+ else{
+  // 같은 와이파이에 여러 명이 몰리면 공개 서버가 접속을 천천히 받아줘요. 바로 포기하지 않고 최대 25초 기다려요.
+  const t0=Date.now();
+  await wait(()=>{if(S)return true;const sec=Math.round((Date.now()-t0)/1000);m.textContent=`방 찾는 중… ${sec}초 (서버 ${liveCount()}/${BROKERS.length}곳 연결됨)`;
+   const allTried=cl&&cl.every(x=>x.connected||x.__failed);return Date.now()-t0>(allTried&&liveCount()===BROKERS.length?10000:25000)},26000);
+  if(!S){leave();lobby('방을 찾지 못했어요. 코드가 맞는지, 방장 폰에서 방이 열려 있는지 확인해 주세요. 친구가 많으면 잠깐 뒤 다시 눌러 보거나, 와이파이를 끄고 데이터로 들어와 보세요.');return}}
  sv(sessionStorage,'jj-room',c);history.replaceState(null,'','#'+c);
 }
 
