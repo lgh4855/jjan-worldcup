@@ -212,3 +212,4 @@ footer a{color:var(--tent);font-weight:700}
 .modeinfo span{display:block;color:var(--mute);font-size:13px}
 .modeinfo b{font-size:20px}
 .modeinfo p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.roomparty{margin:12px max(5vw,16px) 0;width:fit-content;max-width:calc(100% - 32px)}

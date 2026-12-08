@@ -1,5 +1,5 @@
 // 짠! 월드컵 서비스 워커: 페이지·코드는 새 버전 우선(네트워크 먼저), 사진은 저장해 두고 빠르게.
-const V='jjan-v3';
+const V='jjan-v4';
 const CORE=['./','index.html','together.html','install.html','style.css','data.js','online.js','install.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

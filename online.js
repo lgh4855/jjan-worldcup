@@ -6,6 +6,7 @@ const MODES={
  vote:{name:'다 같이 투표',em:'🗳️',short:'각자 폰으로 몰래 투표하고 동시에 공개! 소수파는 이름이 불려요 🍶'}};
 const PREF=(new URLSearchParams(location.search).get('m')||window.MODE||'')==='vote'?'vote':(new URLSearchParams(location.search).get('m')==='sync'?'sync':null);
 const M=()=>S&&S.mode==='vote'?'vote':'sync';
+const party=()=>!S||S.party!==false; // 술자리 모드 (미션 카드·벌주)
 const BROKERS=['wss://broker.emqx.io:8084/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker.hivemq.com:8884/mqtt'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -102,7 +103,7 @@ async function enter(c){
  const mk=c===null;if(mk)c=Array.from({length:4},()=>CH[Math.random()*CH.length|0]).join('');
  try{await connect(c)}catch{cl=null;err('실시간 서버에 연결하지 못했어요. 와이파이를 끄고 데이터로(또는 반대로) 바꾼 뒤 다시 눌러 주세요.');return}
  presence();
- if(mk)setState({v:1,host:me.id,phase:'lobby',mode:PREF||ld(localStorage,'jj-mode','sync'),drinks:{},names:{}});
+ if(mk)setState({v:1,host:me.id,phase:'lobby',mode:PREF||ld(localStorage,'jj-mode','sync'),party:ld(localStorage,'jjan-party',true)!==false,drinks:{},names:{}});
  else{
   // 같은 와이파이에 여러 명이 몰리면 공개 서버가 접속을 천천히 받아줘요. 바로 포기하지 않고 최대 25초 기다려요.
   const t0=Date.now();
@@ -120,7 +121,7 @@ function draw(prev){
  if(M()==='sync'&&prev&&prev.phase==='match'&&d.last&&d.last.at===d.done&&prev.done===d.done-1&&!$('#play').classList.contains('hide')){
   const cs=document.querySelectorAll('#arena .c');
   if(cs.length===2){cs[d.last.k].classList.add('win');cs[1-d.last.k].classList.add('lose')}
-  toast(`"${d.last.l.n}" 가리킨 사람 한 잔! 🍶`);busy=true;setTimeout(()=>{busy=false;next()},650);return}
+  if(party())toast(`"${d.last.l.n}" 가리킨 사람 한 잔! 🍶`);busy=true;setTimeout(()=>{busy=false;next()},650);return}
  next()}
 function mission(m){modal(`<span class="tag">🃏 랜덤 미션 카드</span><p>${esc(m)}</p><button class="btn go" data-x>완료!</button>`);$('#ov .box').classList.add('mission')}
 
@@ -133,7 +134,7 @@ function renderPlayers(){
  if(!$('#play').classList.contains('hide'))foot();
 }
 function drinkBoard(){
- if(!S)return'';
+ if(!S||!party())return'';
  const e=Object.entries(S.drinks||{}).sort((a,b)=>b[1]-a[1]).slice(0,10);if(!e.length)return'';
  const mx=e[0][1];
  return `<div class="board"><h3>오늘의 술고래 🐳</h3><div class="rank">${e.map(([id,c],i)=>`<div><b>${i+1}</b><span>${esc(S.names?.[id]||players[id]?.n||'?')}</span><i style="width:${c/mx*100}%"></i><em>${c}잔</em></div>`).join('')}</div></div>`}
@@ -147,17 +148,19 @@ function room(){
  <p class="hint" id="srv" style="padding-top:12px"></p><div class="acts" style="padding:8px 16px 40px"><button class="btn alt" id="lv">${isHost?'방 닫기':'방 나가기'}</button></div>`;
  renderPlayers();net();
  if(isHost)genreBrowser($('#gbrowse'),{customDesc:'후보를 직접 적어서',onPick:id=>id==='custom'?customGame():pickSize(GENRES.find(g=>g.id===id))});
+ $('#room').onchange=e=>{if(e.target.id==='rparty'&&isHost&&S){const v=e.target.checked;sv(localStorage,'jjan-party',v);setState({...clone(S),party:v})}};
  $('#room').onclick=e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.hasAttribute('data-cp'))return copy(joinUrl(),b);
   if(b.id==='lv')return quit();
-  if(b.dataset.mode&&isHost&&S&&S.mode!==b.dataset.mode){sv(localStorage,'jj-mode',b.dataset.mode);setState({...clone(S),mode:b.dataset.mode})}
+  if(b.dataset&&b.dataset.mode&&isHost&&S&&S.mode!==b.dataset.mode){sv(localStorage,'jj-mode',b.dataset.mode);setState({...clone(S),mode:b.dataset.mode})}
  };
 }
 function modeBox(){
  const m=M();
- if(!isHost)return `<div class="modeinfo"><span>이번 판 방식</span><b>${MODES[m].em} ${MODES[m].name}</b><p>${MODES[m].short}</p></div>`;
- return `<h2 class="pick">어떻게 할까요?</h2><div class="modesel">${Object.entries(MODES).map(([k,v])=>`<button type="button" data-mode="${k}" class="${k}${k===m?' on':''}" aria-pressed="${k===m}"><span class="em">${v.em}</span><b>${v.name}</b><small>${v.short}</small></button>`).join('')}</div>`}
+ if(!isHost)return `<div class="modeinfo"><span>이번 판 방식</span><b>${MODES[m].em} ${MODES[m].name}</b><p>${MODES[m].short}</p><p>${party()?'🍻 술자리 모드 켜짐':'술자리 모드 꺼짐 (미션·벌주 없음)'}</p></div>`;
+ const pt=`<label class="party roomparty"><input type="checkbox" id="rparty"${party()?' checked':''}> <span>술자리 모드<small>랜덤 미션 카드 · 벌주 안내 · 술고래 순위</small></span></label>`;
+ return `<h2 class="pick">어떻게 할까요?</h2><div class="modesel">${Object.entries(MODES).map(([k,v])=>`<button type="button" data-mode="${k}" class="${k}${k===m?' on':''}" aria-pressed="${k===m}"><span class="em">${v.em}</span><b>${v.name}</b><small>${v.short}</small></button>`).join('')}</div>${pt}`}
 function pickSize(g){
  const ss=[];for(let s=4;s<=g.items.length;s*=2)ss.push(s);
  modal(`<h2>${esc(g.e)} ${esc(g.t)}</h2><p>${MODES[M()].em} ${MODES[M()].name} · 몇 강으로 할까요? 시작하면 모두의 화면이 바로 넘어가요.</p>
@@ -182,7 +185,7 @@ function advance(S0,k){
  const s=clone(S0),w=s.round[s.i+k],l=s.round[s.i+1-k];
  s.log.push({r:rname(s.round.length),w,l});s.next.push(w);s.i+=2;s.done++;s.last={k,w,l,at:s.done};
  if(s.i>=s.round.length){if(s.next.length===1){s.phase='done';s.winner=w;s.second=l}else{s.round=s.next;s.next=[];s.i=0}}
- if(s.phase!=='done'&&s.done%5===0&&Math.random()<.75)s.mission={at:s.done,m:MISSIONS[Math.random()*MISSIONS.length|0]};
+ if(s.party!==false&&s.phase!=='done'&&s.done%5===0&&Math.random()<.75)s.mission={at:s.done,m:MISSIONS[Math.random()*MISSIONS.length|0]};
  return s}
 const myVoteNow=()=>myVote&&myVote.at===S.done?myVote.k:(S.votes&&S.votes[me.id]!=null?S.votes[me.id]:null);
 function canClick(){
@@ -213,7 +216,7 @@ function foot(){
  if(d.win==null){f.innerHTML=`<p class="hint big">⚖️ 동점! ${isHost?'이길 쪽을 눌러서 방장이 결정해 주세요':'방장이 결정하는 중…'}</p>`;return}
  const names=(d.drunk||[]).map(id=>d.names?.[id]||'?');
  const last=d.round.length===2;
- f.innerHTML=`<p class="drink">${names.length?`🍶 한 잔: ${names.map(esc).join(', ')}`:'만장일치! 다 같이 짠 🍻'}</p>
+ f.innerHTML=`<p class="drink">${names.length?(party()?`🍶 한 잔: `:`🙋 소수파: `)+names.map(esc).join(', '):(party()?'만장일치! 다 같이 짠 🍻':'만장일치! 🎉')}</p>
  ${isHost?`<button class="btn go" id="nx">${last?'우승 발표 🏆':'다음 경기 ▶'}</button>`:'<p class="hint">방장이 다음으로 넘기는 중…</p>'}`}
 
 $('#arena').onclick=e=>{
@@ -241,7 +244,7 @@ function reveal(){
  if(c0===c1){s.tie=true;s.win=null}else resolve(s,c0>c1?0:1);setState(s)}
 function resolve(s,k){
  s.win=k;s.drunk=Object.keys(s.votes).filter(id=>s.votes[id]!==k);
- for(const id of s.drunk){s.drinks[id]=(s.drinks[id]||0)+1;if(players[id])s.names[id]=players[id].n}}
+if(s.party!==false)for(const id of s.drunk){s.drinks[id]=(s.drinks[id]||0)+1;if(players[id])s.names[id]=players[id].n}}
 
 /* ---------- 결과 ---------- */
 function result(){
