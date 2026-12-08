@@ -34,7 +34,6 @@
   </header>
   <div class="tent"></div>
   <div class="bar">
-    <label class="party"><input type="checkbox" id="partyT"> <span>술자리 모드<small>카운트다운 · 소수파 벌주 · 랜덤 미션</small></span></label>
     <span style="color:var(--mute);font-size:14px" id="cnt"></span>
   </div>
   <h2 class="sect">폰 여러 대로 같이 하기</h2>
@@ -71,8 +70,8 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 let party=store.get('jjan-party',true),S=null,hist=[],busy=false,custom=null;
-$('#partyT').checked=party;
-$('#partyT').onchange=e=>{party=e.target.checked;store.set('jjan-party',party)};
+const partySwitch=()=>`<label class="party mparty"><input type="checkbox" id="partyT"${party?' checked':''}> <span>술자리 모드<small>카운트다운 · 벌주 안내 · 랜덤 미션 카드</small></span></label>`;
+document.addEventListener('change',e=>{if(e.target.id==='partyT'){party=e.target.checked;store.set('jjan-party',party)}});
 $('#cnt').textContent=`월드컵 ${GENRES.length}종 · 후보 ${GENRES.reduce((a,g)=>a+g.items.length,0)}개`;
 
 genreBrowser($('#browser'),{onPick:id=>id==='custom'?openCustom():pickSize(GENRES.find(g=>g.id===id))});
@@ -82,7 +81,7 @@ function pickSize(g){
  const ss=sizesFor(g.items.length);
  modal(`<h2>${g.e} ${esc(g.t)}</h2><p>${esc(g.d)} — 몇 강으로 할까요?</p>
  <div class="sizes">${ss.map(s=>`<button data-s="${s}">${s===4?'4강':s+'강'}</button>`).join('')}</div>
- <p style="font-size:14px">후보는 매번 무작위로 섞여요.${party?' 술자리 모드 켜짐 🍻':''}</p>
+ ${partySwitch()}<p style="font-size:14px">후보는 매번 무작위로 섞여요.</p>
  <button class="btn alt" data-x>취소</button>`,b=>{if(b.dataset.s)start(g,+b.dataset.s)});
 }
 function modal(html,on){const o=$('#ov');o.innerHTML=`<div class="box" role="dialog" aria-modal="true">${html}</div>`;o.classList.remove('hide');
