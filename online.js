@@ -1,10 +1,11 @@
-// 짠! 월드컵 온라인 모드 — window.MODE: 'sync'(방장 화면 공유) | 'vote'(다 같이 투표)
+// 짠! 월드컵 같이 하기 — 방장이 방 안에서 방식을 골라요: 'sync'(방장 화면 공유) | 'vote'(다 같이 투표)
 // 공개 MQTT 브로커로 같은 방 코드의 기기끼리 상태를 주고받아요. 방 상태는 방장 기기가 관리해요.
 {
-const MODE=window.MODE==='vote'?'vote':'sync';
-const T=MODE==='vote'
- ?{name:'다 같이 투표',em:'🗳️',desc:'각자 폰으로 몰래 투표하고 동시에 공개! 소수파는 이름이 불려요 🍶'}
- :{name:'방장 화면 공유',em:'📺',desc:'방장이 고르면 모두의 폰이 같은 화면으로 넘어가요. 다 같이 "하나, 둘, 셋!" 하고 가리키기 👉'};
+const MODES={
+ sync:{name:'방장 화면 공유',em:'📺',short:'방장이 고르면 모두의 폰이 같이 넘어가요. "하나, 둘, 셋!" 하고 동시에 가리키기 👉'},
+ vote:{name:'다 같이 투표',em:'🗳️',short:'각자 폰으로 몰래 투표하고 동시에 공개! 소수파는 이름이 불려요 🍶'}};
+const PREF=(new URLSearchParams(location.search).get('m')||window.MODE||'')==='vote'?'vote':(new URLSearchParams(location.search).get('m')==='sync'?'sync':null);
+const M=()=>S&&S.mode==='vote'?'vote':'sync';
 const BROKERS=['wss://broker.emqx.io:8084/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker.hivemq.com:8884/mqtt'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -38,7 +39,7 @@ async function copy(t,btn){try{await navigator.clipboard.writeText(t);btn.textCo
 /* ---------- 네트워크 ---------- */
 // 공개 서버 여러 곳에 동시에 연결해요. 네트워크마다 막히는 포트가 달라서, 하나라도 겹치면 같은 방에서 만날 수 있어요.
 function connect(c){return new Promise((res,rej)=>{
- code=c;base=`jjanwc1/${MODE}/${c}`;let done=false;cl=[];
+ code=c;base=`jjanwc1/room/${c}`;let done=false;cl=[];
  const t=setTimeout(()=>{if(!done){done=true;for(const x of cl)try{x.end(true)}catch{};cl=null;rej(new Error('timeout'))}},12000);
  BROKERS.forEach((url,bi)=>{
   let c2;try{c2=mqtt.connect(url,{clientId:'jj_'+me.id+'_'+Math.random().toString(36).slice(2,6),connectTimeout:9000,reconnectPeriod:3000,clean:true,
@@ -78,7 +79,7 @@ function setState(s){s.seq=(S?S.seq:0)+1;pub('state',s,true);onState(s)}
 function lobby(msg){
  show('lobby');close();
  const hc=location.hash.slice(1).toUpperCase();
- $('#lobby').innerHTML=`<header class="hero mini"><div><a class="back" href="./">← 짠! 월드컵 홈</a><h1>${T.em} ${T.name}</h1><p>${T.desc}</p></div></header><div class="tent"></div>
+ $('#lobby').innerHTML=`<header class="hero mini"><div><a class="back" href="./">← 짠! 월드컵 홈</a><h1>👥 같이 하기</h1><p>방을 만들고 친구들이 QR로 들어오면, 방장이 방식을 골라요. 📺 방장 화면 공유 또는 🗳️ 다 같이 투표!</p></div></header><div class="tent"></div>
  <form class="lob" id="lf" autocomplete="off">
   <label>내 이름<input type="text" id="nm" maxlength="10" placeholder="예: 민수" value="${esc(myName)}"></label>
   <button class="btn go" type="button" id="mk">방 만들기 (내가 방장)</button>
@@ -101,7 +102,7 @@ async function enter(c){
  const mk=c===null;if(mk)c=Array.from({length:4},()=>CH[Math.random()*CH.length|0]).join('');
  try{await connect(c)}catch{cl=null;err('실시간 서버에 연결하지 못했어요. 와이파이를 끄고 데이터로(또는 반대로) 바꾼 뒤 다시 눌러 주세요.');return}
  presence();
- if(mk)setState({v:1,host:me.id,phase:'lobby',drinks:{},names:{}});
+ if(mk)setState({v:1,host:me.id,phase:'lobby',mode:PREF||ld(localStorage,'jj-mode','sync'),drinks:{},names:{}});
  else{await wait(()=>S,7000);if(!S){leave();lobby('방을 찾지 못했어요. 코드가 맞는지, 방장 폰에서 방이 열려 있는지 확인해 주세요. 계속 안 되면 방장과 같은 와이파이로 바꿔 보세요.');return}}
  sv(sessionStorage,'jj-room',c);history.replaceState(null,'','#'+c);
 }
@@ -111,7 +112,7 @@ function draw(prev){
  const d=S;
  if(d.phase==='lobby'){room();return}
  const next=()=>{if(S!==d)return;if(d.phase==='done')result();else{play();if(prev&&d.mission&&d.mission.at===d.done&&prev.mission?.at!==d.mission.at)mission(d.mission.m)}};
- if(MODE==='sync'&&prev&&prev.phase==='match'&&d.last&&d.last.at===d.done&&prev.done===d.done-1&&!$('#play').classList.contains('hide')){
+ if(M()==='sync'&&prev&&prev.phase==='match'&&d.last&&d.last.at===d.done&&prev.done===d.done-1&&!$('#play').classList.contains('hide')){
   const cs=document.querySelectorAll('#arena .c');
   if(cs.length===2){cs[d.last.k].classList.add('win');cs[1-d.last.k].classList.add('lose')}
   toast(`"${d.last.l.n}" 가리킨 사람 한 잔! 🍶`);busy=true;setTimeout(()=>{busy=false;next()},650);return}
@@ -127,15 +128,16 @@ function renderPlayers(){
  if(!$('#play').classList.contains('hide'))foot();
 }
 function drinkBoard(){
- if(MODE!=='vote'||!S)return'';
+ if(!S)return'';
  const e=Object.entries(S.drinks||{}).sort((a,b)=>b[1]-a[1]).slice(0,10);if(!e.length)return'';
  const mx=e[0][1];
  return `<div class="board"><h3>오늘의 술고래 🐳</h3><div class="rank">${e.map(([id,c],i)=>`<div><b>${i+1}</b><span>${esc(S.names?.[id]||players[id]?.n||'?')}</span><i style="width:${c/mx*100}%"></i><em>${c}잔</em></div>`).join('')}</div></div>`}
 
 function room(){
  show('room');close();
- $('#room').innerHTML=`<header class="hero mini"><div><h1>${T.em} 방 ${esc(code)}</h1><p>${isHost?'친구들한테 QR을 보여주거나 링크를 보내세요. 다 모이면 월드컵을 골라요.':'들어왔어요! 방장이 월드컵을 고르는 중이에요…'}</p></div></header><div class="tent"></div>
+ $('#room').innerHTML=`<header class="hero mini"><div><h1>${MODES[M()].em} 방 ${esc(code)}</h1><p>${isHost?'친구들한테 QR을 보여주거나 링크를 보내세요. 다 모이면 방식과 월드컵을 골라요.':'들어왔어요! 방장이 고르는 중이에요…'}</p></div></header><div class="tent"></div>
  <div class="roomtop">${shareBox()}<div class="people"><h3>참가자 <span id="pc"></span></h3><div class="chips" id="chips"></div>${drinkBoard()}</div></div>
+ ${modeBox()}
  ${isHost?`<h2 class="pick">어떤 월드컵을 할까요?</h2><div id="gbrowse"></div>`:'<p class="waiting">⏳ 잠시만 기다려 주세요</p>'}
  <p class="hint" id="srv" style="padding-top:12px"></p><div class="acts" style="padding:8px 16px 40px"><button class="btn alt" id="lv">${isHost?'방 닫기':'방 나가기'}</button></div>`;
  renderPlayers();net();
@@ -144,11 +146,16 @@ function room(){
   const b=e.target.closest('button');if(!b)return;
   if(b.hasAttribute('data-cp'))return copy(joinUrl(),b);
   if(b.id==='lv')return quit();
+  if(b.dataset.mode&&isHost&&S&&S.mode!==b.dataset.mode){sv(localStorage,'jj-mode',b.dataset.mode);setState({...clone(S),mode:b.dataset.mode})}
  };
 }
+function modeBox(){
+ const m=M();
+ if(!isHost)return `<div class="modeinfo"><span>이번 판 방식</span><b>${MODES[m].em} ${MODES[m].name}</b><p>${MODES[m].short}</p></div>`;
+ return `<h2 class="pick">어떻게 할까요?</h2><div class="modesel">${Object.entries(MODES).map(([k,v])=>`<button type="button" data-mode="${k}" class="${k}${k===m?' on':''}" aria-pressed="${k===m}"><span class="em">${v.em}</span><b>${v.name}</b><small>${v.short}</small></button>`).join('')}</div>`}
 function pickSize(g){
  const ss=[];for(let s=4;s<=g.items.length;s*=2)ss.push(s);
- modal(`<h2>${esc(g.e)} ${esc(g.t)}</h2><p>몇 강으로 할까요? 시작하면 모두의 화면이 바로 넘어가요.</p>
+ modal(`<h2>${esc(g.e)} ${esc(g.t)}</h2><p>${MODES[M()].em} ${MODES[M()].name} · 몇 강으로 할까요? 시작하면 모두의 화면이 바로 넘어가요.</p>
  <div class="sizes">${ss.slice(-3).map(s=>`<button data-s="${s}">${s}강</button>`).join('')}</div><button class="btn alt" data-x>취소</button>`,b=>{if(b.dataset.s)startGame(g,+b.dataset.s)})}
 function customGame(){
  modal(`<h2>✏️ 나만의 월드컵</h2><input type="text" id="cT" maxlength="30" placeholder="제목 (예: 우리 과 최고의 MT 장소)">
@@ -174,7 +181,7 @@ function advance(S0,k){
  return s}
 const myVoteNow=()=>myVote&&myVote.at===S.done?myVote.k:(S.votes&&S.votes[me.id]!=null?S.votes[me.id]:null);
 function canClick(){
- if(MODE==='sync')return isHost&&S.phase==='match';
+ if(M()==='sync')return isHost&&S.phase==='match';
  return S.phase==='match'||(S.phase==='reveal'&&S.win==null&&isHost)}
 function play(){
  show('play');
@@ -191,7 +198,7 @@ function play(){
  foot()}
 function foot(){
  const d=S,f=$('#foot');if(!d||d.phase==='lobby'||d.phase==='done')return;
- if(MODE==='sync'){
+ if(M()==='sync'){
   f.innerHTML=isHost?`<button class="btn go" id="cdb">하나, 둘, 셋! 🍻</button><p class="hint">카드를 누르면 모두의 화면이 같이 넘어가요</p>`
    :`<p class="hint big">👑 방장이 고르는 중 · "하나, 둘, 셋!"에 맞춰 동시에 가리키기</p>`;return}
  if(d.phase==='match'){
@@ -206,7 +213,7 @@ function foot(){
 
 $('#arena').onclick=e=>{
  const c=e.target.closest('.c');if(!c||busy||!S||!canClick())return;const k=+c.dataset.k;
- if(MODE==='sync'){setState(advance(S,k));return}
+ if(M()==='sync'){setState(advance(S,k));return}
  if(S.phase==='match'){myVote={at:S.done,k};pub('vote',{id:me.id,at:S.done,k});play();return}
  if(isHost){const s=clone(S);resolve(s,k);setState(s)}};
 $('#foot').onclick=e=>{
@@ -220,7 +227,7 @@ function onVote(d){
  if(S.votes[d.id]===d.k)return;
  const s=clone(S);s.votes[d.id]=d.k;if(players[d.id])s.names[d.id]=players[d.id].n;setState(s);checkAll()}
 function checkAll(){
- if(!isHost||!S||MODE!=='vote'||S.phase!=='match')return;
+ if(!isHost||!S||M()!=='vote'||S.phase!=='match')return;
  const ids=Object.keys(players);clearTimeout(revT);
  if(ids.length&&ids.every(id=>id in S.votes))revT=setTimeout(reveal,700)}
 function reveal(){
@@ -264,7 +271,7 @@ $('#quit').onclick=quit;
 $('#codeBtn').onclick=()=>{modal(`<h2>친구 초대</h2>${shareBox()}<button class="btn alt" data-x>닫기</button>`,b=>{if(b.hasAttribute('data-cp')){copy(joinUrl(),b);return false}})};
 
 /* ---------- 시작 ---------- */
-document.title=T.name+' · 짠! 월드컵';
+document.title='같이 하기 · 짠! 월드컵';
 const saved=ld(sessionStorage,'jj-room',null),hc=location.hash.slice(1).toUpperCase();
 lobby();
 if(saved&&saved===hc&&myName)enter(hc); // 새로고침하면 같은 방으로 자동 재입장

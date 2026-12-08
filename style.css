@@ -195,3 +195,20 @@ footer a{color:var(--tent);font-weight:700}
 #inst .x{background:none;color:var(--mute);padding:6px}
 @keyframes instUp{from{transform:translateY(120%)}}
 .installcta{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 28px;max-width:420px;background:var(--soju);color:#fff;text-decoration:none;font-weight:900;border-radius:99px;padding:12px 20px}
+/* 같이 하기: 하나로 합친 카드 + 방 안 방식 선택 */
+.mode.together{background:linear-gradient(150deg,var(--tent) 0%,#d43a0c 55%,var(--soju) 100%)}
+.mode .mtags{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mode .mtags span{background:#ffffff2e;border-radius:99px;padding:3px 10px;font-size:13px;font-weight:700}
+.modesel{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px max(5vw,16px) 0;max-width:1240px;margin:0 auto}
+.modesel button{display:grid;gap:4px;justify-items:start;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:18px;padding:12px 14px;cursor:pointer;transition:transform .12s,border-color .12s}
+.modesel button .em{font-size:30px;line-height:1}
+.modesel button b{font-size:17px}
+.modesel button small{color:var(--mute);font-size:12.5px;line-height:1.35}
+.modesel button.on.sync{border-color:var(--tent);background:color-mix(in srgb,var(--tent) 12%,var(--card))}
+.modesel button.on.vote{border-color:var(--soju);background:color-mix(in srgb,var(--soju) 14%,var(--card))}
+.modesel button.on b::after{content:" ✓"}
+.modesel button:active{transform:scale(.97)}
+.modeinfo{max-width:820px;margin:4px auto 0;padding:12px 16px;text-align:center}
+.modeinfo span{display:block;color:var(--mute);font-size:13px}
+.modeinfo b{font-size:20px}
+.modeinfo p{margin:4px 0 0;color:var(--mute);font-size:14px}

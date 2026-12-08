@@ -16,7 +16,6 @@
     {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ],
   "shortcuts": [
-    {"name": "방장 화면 공유", "url": "./sync.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-    {"name": "다 같이 투표", "url": "./vote.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+    {"name": "같이 하기", "url": "./together.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
   ]
 }
