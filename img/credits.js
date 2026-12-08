@@ -441,12 +441,6 @@ const CREDITS={
    "lic": "CC BY 2.0",
    "url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Anju-nogari.and.nuts.jpg"
   },
-  "닭발": {
-   "t": "Chicken feet.jpg",
-   "by": "User:Anna Frodesiak",
-   "lic": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Chicken_feet.jpg"
-  },
   "땅콩": {
    "t": "Roasted Peanuts with shell.jpg",
    "by": "Sanjay Acharya",
@@ -1386,12 +1380,6 @@ const CREDITS={
    "by": "향긋한 커피매니아",
    "lic": "CC BY 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Dak-kkochi_1.jpg"
-  },
-  "닭발": {
-   "t": "Chicken feet.jpg",
-   "by": "User:Anna Frodesiak",
-   "lic": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Chicken_feet.jpg"
   },
   "닭볶음탕": {
    "t": "Korean.food-Dakbokemtang-01.jpg",
