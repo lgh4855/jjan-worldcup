@@ -3985,5 +3985,1413 @@ const CREDITS={
    "lic": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Black_Sesame_Bingsu_Terrytown_LA.JPG"
   }
+ },
+ "ramen": {
+  "농심 신라면": {
+   "t": "Bowl of Shin Ramyun",
+   "by": "camknows",
+   "lic": "CC BY-NC-SA 2.0",
+   "url": "https://www.flickr.com/photos/13101664@N03/4441140937"
+  },
+  "농심 안성탕면": {
+   "t": "안성탕면 (Ansungtangmyun)",
+   "by": "debbietingzon",
+   "lic": "CC BY 2.0",
+   "url": "https://www.flickr.com/photos/32031278@N03/9265601698"
+  },
+  "라면볶이": {
+   "t": "Rabokki - Pocha Bar and Grill, Carnegie",
+   "by": "avlxyz",
+   "lic": "CC BY-NC 2.0",
+   "url": "https://www.flickr.com/photos/10559879@N00/16631803964"
+  },
+  "삼양 삼양라면": {
+   "t": "Samyang Instant Noodles",
+   "by": "ffuentes",
+   "lic": "CC BY 2.0",
+   "url": "https://www.flickr.com/photos/86598279@N00/5562934685"
+  },
+  "오뚜기 김치라면": {
+   "t": "아침식사: 김치 라면 (Breakfast: Kimchi Ramen)",
+   "by": "debbietingzon",
+   "lic": "CC BY 2.0",
+   "url": "https://www.flickr.com/photos/32031278@N03/12871235154"
+  },
+  "팔도 도시락": {
+   "t": "Dosirac",
+   "by": "hey skinny",
+   "lic": "CC BY-NC 2.0",
+   "url": "https://www.flickr.com/photos/70849827@N00/1076575492"
+  }
+ },
+ "supercar": {
+  "1969 포드 머스텡": {
+   "t": "Leimershof 7. US-Car-Treffen Ford Mustang Boss 429-20230909-RM-170329.jpg",
+   "by": "Ermell",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Leimershof_7._US-Car-Treffen_Ford_Mustang_Boss_429-20230909-RM-170329.jpg"
+  },
+  "1969 포드 머스텡 마하 1 ( 존윅 )": {
+   "t": "1969 Ford Mustang Mach I, Blenheim Classics Auto Show, Blenheim, Ontario, 2025-06-21 02.jpg",
+   "by": "Crisco 1492",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Ford_Mustang_Mach_I,_Blenheim_Classics_Auto_Show,_Blenheim,_Ontario,_2025-06-21_02.jpg"
+  },
+  "1969 포드 머스텡 보스 429": {
+   "t": "Leimershof 7. US-Car-Treffen Ford Mustang Boss 429-20230909-RM-170329.jpg",
+   "by": "Ermell",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Leimershof_7._US-Car-Treffen_Ford_Mustang_Boss_429-20230909-RM-170329.jpg"
+  },
+  "2012 람보르기니 아벤타도르": {
+   "t": "Lamborghini Aventador LP 700-4 Roadster (50863005516).jpg",
+   "by": "Alexandre Prevot from Nancy, France",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_Roadster_(50863005516).jpg"
+  },
+  "2012 람보르기니 아벤타도르 J": {
+   "t": "Lamborghini Aventador - Flickr - J.Smith831.jpg",
+   "by": "J.Smith831",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_-_Flickr_-_J.Smith831.jpg"
+  },
+  "2012 롤스로이스 팬텀": {
+   "t": "Rolls Royce Phantom Phantom Series I - Flickr - FaceMePLS.jpg",
+   "by": "FaceMePLS from The Hague, The Netherlands",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Phantom_Phantom_Series_I_-_Flickr_-_FaceMePLS.jpg"
+  },
+  "2014 람보르기니 베네노 로드스터": {
+   "t": "Lamborghini Asterion Concept 20170101 175758.jpg",
+   "by": "MB-one",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Asterion_Concept_20170101_175758.jpg"
+  },
+  "2017 롤스로이스 팬텀": {
+   "t": "Rolls-Royce Phantom, IAA 2017, Frankfurt (1Y7A1733).jpg",
+   "by": "MB-one",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom,_IAA_2017,_Frankfurt_(1Y7A1733).jpg"
+  },
+  "2018 SSC 투아트라 컨셉트": {
+   "t": "2019 SSC Tuatara at Pebble Beach Press Conference.jpg",
+   "by": "SSCNA",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_SSC_Tuatara_at_Pebble_Beach_Press_Conference.jpg"
+  },
+  "2019 람보르기니 우라칸 GT3 에보": {
+   "t": "Miguel Ramos, Barwell Motorsport Lamborghini Huracan GT3 Evo, 2019.jpg",
+   "by": "Interceptor73",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Miguel_Ramos,_Barwell_Motorsport_Lamborghini_Huracan_GT3_Evo,_2019.jpg"
+  },
+  "2019 롤스로이스 고스트 블랙뱃지": {
+   "t": "2019 Rolls-Royce Ghost Zenith.jpg",
+   "by": "Vauxford",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Ghost_Zenith.jpg"
+  },
+  "2019 롤스로이스 레이스 블랙뱃지": {
+   "t": "Rolls-Royce Wraith Genf 2019 1Y7A5147.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Wraith_Genf_2019_1Y7A5147.jpg"
+  },
+  "2019 쉐보레 콜벳 C7 ZR1 컨버터블": {
+   "t": "2019 Chevrolet Corvette C7 ZR1 LC24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Corvette_C7_ZR1_LC24.jpg"
+  },
+  "2020 람보르기니 우라칸 에보 노비텍": {
+   "t": "Erik Mayrink - Lamborghini 2020.png",
+   "by": "KKRacing",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Erik_Mayrink_-_Lamborghini_2020.png"
+  },
+  "2020 벤츠 AMG GT 블랙시리즈": {
+   "t": "2020 Mercedes-AMG GT Edition 476 SCD 24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-AMG_GT_Edition_476_SCD_24.jpg"
+  },
+  "2020 벤틀리 컨티넨탈 GTC 스타테크": {
+   "t": "2020 Bentley Continental GTC HCC23.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Bentley_Continental_GTC_HCC23.jpg"
+  },
+  "2020 아스파크 아울": {
+   "t": "Aspark Owl Back IMG 0333.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aspark_Owl_Back_IMG_0333.jpg"
+  },
+  "2020 아우디 R8 디세니움 에디션": {
+   "t": "Audi-R8-V10-Front.jpg",
+   "by": "1994McLarenF1",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi-R8-V10-Front.jpg"
+  },
+  "2020 코닉세그 제메라": {
+   "t": "2020 Koenigsegg Gemera 2.0.jpg",
+   "by": "Liam Walker",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Koenigsegg_Gemera_2.0.jpg"
+  },
+  "2021 람보르기니 우라칸 에보 RWD 노비텍": {
+   "t": "Lamborghini Countach LPI 800-4 IMG 8019.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LPI_800-4_IMG_8019.jpg"
+  },
+  "2021 람보르기니 우루스 그래피트 캡슐": {
+   "t": "2021 Lamborghini Urus UR11 USS FOS21.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Lamborghini_Urus_UR11_USS_FOS21.jpg"
+  },
+  "2021 벤츠 AMG GT 로드스터 스텔스 에디션": {
+   "t": "Mercedes-AMG R190 GT R Roadster Speedlegend IAA 2021 1X7A0126.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_R190_GT_R_Roadster_Speedlegend_IAA_2021_1X7A0126.jpg"
+  },
+  "2021 아우디 R8 그린헬 에디션": {
+   "t": "Audi R8 C, Bj. 1999 (museum mobile 2013-09-03).JPG",
+   "by": "Lothar Spurzem",
+   "lic": "CC BY-SA 2.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_R8_C,_Bj._1999_(museum_mobile_2013-09-03).JPG"
+  },
+  "2021 페라리 F8 트리뷰토 노비텍": {
+   "t": "Ferrari Portofino M IMG 4351.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_M_IMG_4351.jpg"
+  },
+  "2023 벤츠 AMG 원": {
+   "t": "Mercedes-AMG One, EMS 2024, Essen (P1032097).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_One,_EMS_2024,_Essen_(P1032097).jpg"
+  },
+  "2023 쉐보레 콜벳 스팅레이 70주년 기념모델": {
+   "t": "70 chevelle 73 vette 6-10-23.png",
+   "by": "Captainpisslord",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:70_chevelle_73_vette_6-10-23.png"
+  },
+  "W 모터스 라이칸 하이퍼스포츠": {
+   "t": "Lykan HyperSport (17674415112).jpg",
+   "by": "emperornie",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lykan_HyperSport_(17674415112).jpg"
+  },
+  "W 모터스 페니어 슈퍼 스포트": {
+   "t": "Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1581).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1581).jpg"
+  },
+  "기아 봉고 단거리 다연장로켓 탑재형": {
+   "t": "Kia Bongo Dobong Driving Test.jpg",
+   "by": "Ox1997cow",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Bongo_Dobong_Driving_Test.jpg"
+  },
+  "나사 하이페리온 XP-1": {
+   "t": "DSCF1404 (52536293536).jpg",
+   "by": "Stacy Sheff from Los Angeles, USA",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:DSCF1404_(52536293536).jpg"
+  },
+  "노비텍 람보르기니 아벤타도르 SVJ": {
+   "t": "Osaka Auto Messe 2020 (18) - NOVITEC Lamborghini Urus.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(18)_-_NOVITEC_Lamborghini_Urus.jpg"
+  },
+  "노비텍 람보르기니 우라칸 STO": {
+   "t": "Osaka Auto Messe 2020 (18) - NOVITEC Lamborghini Urus.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(18)_-_NOVITEC_Lamborghini_Urus.jpg"
+  },
+  "노비텍 람보르기니 우라칸 퍼포만테": {
+   "t": "Osaka Auto Messe 2020 (18) - NOVITEC Lamborghini Urus.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(18)_-_NOVITEC_Lamborghini_Urus.jpg"
+  },
+  "노비텍 맥라렌 570S 스파이더": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "노비텍 맥라렌 600LT": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "노비텍 맥라렌 620R": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "노비텍 맥라렌 720S": {
+   "t": "McLaren 720S Novitec (55205454799).jpg",
+   "by": "Alexandre Prevot from Nancy, France",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S_Novitec_(55205454799).jpg"
+  },
+  "노비텍 맥라렌 720S 스파이더": {
+   "t": "Osaka Auto Messe 2022 (358) - NOVITEC McLaren 720S N-Largo spider.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(358)_-_NOVITEC_McLaren_720S_N-Largo_spider.jpg"
+  },
+  "노비텍 맥라렌 765LT": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "노비텍 맥라렌 GT": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "노비텍 맥라렌 세나": {
+   "t": "Mclaren senna - Novitec Group Headquarters.jpg",
+   "by": "Apinkduck",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mclaren_senna_-_Novitec_Group_Headquarters.jpg"
+  },
+  "노비텍 토라도 아벤타도르": {
+   "t": "Lamborghini ABA-47L539 Aventador LP 700-4 Roadster (24021012362).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_ABA-47L539_Aventador_LP_700-4_Roadster_(24021012362).jpg"
+  },
+  "노비텍 페라리 488 피스타": {
+   "t": "Novitec Ferrari F430 AME.jpg",
+   "by": "Thomas doerfer",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Novitec_Ferrari_F430_AME.jpg"
+  },
+  "노비텍 페라리 812 N 라고": {
+   "t": "Osaka Auto Messe 2020 (19) - NOVITEC Ferrari 812 Superfast N-LARGO.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(19)_-_NOVITEC_Ferrari_812_Superfast_N-LARGO.jpg"
+  },
+  "노비텍 페라리 F8 트리뷰토 N 라고": {
+   "t": "Osaka Auto Messe 2022 (356) - NOVITEC F8 N-Largo 1 of 15.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(356)_-_NOVITEC_F8_N-Largo_1_of_15.jpg"
+  },
+  "노비텍 페라리 SF90 스트라달레": {
+   "t": "Novitec Ferrari F430 AME.jpg",
+   "by": "Thomas doerfer",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Novitec_Ferrari_F430_AME.jpg"
+  },
+  "데빌 16": {
+   "t": "Devel-sixteen.jpg",
+   "by": "Kalashae",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Devel-sixteen.jpg"
+  },
+  "람보르기니 SC18": {
+   "t": "2019 Lamborghini SC18 Alston FOS19.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_Lamborghini_SC18_Alston_FOS19.jpg"
+  },
+  "람보르기니 SC20": {
+   "t": "Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_BAS_24,_Brussels_(P1170470).jpg"
+  },
+  "람보르기니 람보 V12 비전 그란투리스모": {
+   "t": "Lamborghini Lambo V12 Vision Gran Turismo GIMS 2024 1X7A2041.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Lambo_V12_Vision_Gran_Turismo_GIMS_2024_1X7A2041.jpg"
+  },
+  "람보르기니 레벤톤": {
+   "t": "Lamborghini Reventon IAA 2009.JPG",
+   "by": "Bobleponge31",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Reventon_IAA_2009.JPG"
+  },
+  "람보르기니 레부엘토": {
+   "t": "Lamborghini Revuelto DSC 6987.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6987.jpg"
+  },
+  "람보르기니 레부엘토 아레나": {
+   "t": "Lamborghini Revuelto DSC 6985.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985.jpg"
+  },
+  "람보르기니 무르시엘라고 LP670-4 SV": {
+   "t": "Black Lamborghini Murcielago LP670-4 SV (Ank Kumar) 02.jpg",
+   "by": "Ank Kumar",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_Lamborghini_Murcielago_LP670-4_SV_(Ank_Kumar)_02.jpg"
+  },
+  "람보르기니 베네노": {
+   "t": "Geneva MotorShow 2013 - Lamborghini Veneno 1.jpg",
+   "by": "Clément Bucco-Lechat",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Lamborghini_Veneno_1.jpg"
+  },
+  "람보르기니 세스토 엘레멘토": {
+   "t": "Lamborghini Sesto Elemento.jpg",
+   "by": "Sébastien Rondet",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Sesto_Elemento.jpg"
+  },
+  "람보르기니 센테나리오": {
+   "t": "Lamborghini Centenario Paris.jpg",
+   "by": "Y.Leclercq",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Centenario_Paris.jpg"
+  },
+  "람보르기니 센테나리오 로드스터": {
+   "t": "Lamborghini Centenario Roadster Retro Classics 2020 IMG 0077.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Centenario_Roadster_Retro_Classics_2020_IMG_0077.jpg"
+  },
+  "람보르기니 시안": {
+   "t": "Lamborghini Sian at IAA 2019 IMG 0332.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Sian_at_IAA_2019_IMG_0332.jpg"
+  },
+  "람보르기니 시안 로드스터": {
+   "t": "2021 Lamborghini Sian Roadster TM26.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Lamborghini_Sian_Roadster_TM26.jpg"
+  },
+  "람보르기니 아벤타도르 50 주년": {
+   "t": "Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_BAS_24,_Brussels_(P1170470).jpg"
+  },
+  "람보르기니 아벤타도르 S": {
+   "t": "Lamborghini Aventador S Roadster, IAA 2017, Frankfurt (1Y7A2846).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster,_IAA_2017,_Frankfurt_(1Y7A2846).jpg"
+  },
+  "람보르기니 아벤타도르 S 로드스터": {
+   "t": "Lamborghini Aventador S Roadster Back IMG 0717.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg"
+  },
+  "람보르기니 아벤타도르 S 요지 야마모토": {
+   "t": "Lamborghini Aventador S Roadster Back IMG 0717.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg"
+  },
+  "람보르기니 아벤타도르 SV": {
+   "t": "Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_BAS_24,_Brussels_(P1170470).jpg"
+  },
+  "람보르기니 아벤타도르 SV 로드스터": {
+   "t": "Lamborghini Aventador SV Roadster Porrentrury.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SV_Roadster_Porrentrury.jpg"
+  },
+  "람보르기니 아벤타도르 SVJ": {
+   "t": "Lamborghini Aventador SVJ Roadster IMG 9580.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_IMG_9580.jpg"
+  },
+  "람보르기니 아벤타도르 SVJ XAGO 에디션": {
+   "t": "2021 Lamborghini Aventador SVJ 63 Edition Roadster.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Lamborghini_Aventador_SVJ_63_Edition_Roadster.jpg"
+  },
+  "람보르기니 아벤타도르 SVJ 로드스터": {
+   "t": "Lamborghini Aventador SVJ Roadster IMG 9580.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_IMG_9580.jpg"
+  },
+  "람보르기니 아벤타도르 로드스터": {
+   "t": "Lamborghini Aventador SVJ Roadster IMG 9580.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_IMG_9580.jpg"
+  },
+  "람보르기니 아벤타도르 미우라 오마주": {
+   "t": "Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1486).jpg"
+  },
+  "람보르기니 아벤타도르 울티마": {
+   "t": "Lamborghini Aventador, Motortreff Bella Italia 2024, Munich (P1190389-RR).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_Motortreff_Bella_Italia_2024,_Munich_(P1190389-RR).jpg"
+  },
+  "람보르기니 아벤타도르 울티마 로드스터": {
+   "t": "Lamborghini Aventador S Roadster Back IMG 0717.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg"
+  },
+  "람보르기니 아벤타도르 트랜스포머 4 록다운": {
+   "t": "Lamborghini Aventador SVJ Roadster IMG 9580.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_IMG_9580.jpg"
+  },
+  "람보르기니 아벤타도르 피렐리 에디션": {
+   "t": "Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_BAS_24,_Brussels_(P1170470).jpg"
+  },
+  "람보르기니 아벤타도르 피카츄 에디션": {
+   "t": "Lamborghini Aventador S Roadster Back IMG 0717.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg"
+  },
+  "람보르기니 에고이스타": {
+   "t": "Lamborghini Egoista front.jpg",
+   "by": "Herranderssvensson",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Egoista_front.jpg"
+  },
+  "람보르기니 에스토크": {
+   "t": "Lamborghini Estoque.jpg",
+   "by": "Ascaron",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Estoque.jpg"
+  },
+  "람보르기니 오텐티카": {
+   "t": "Lamborghini Aventador LP700-4 IMG 0004.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP700-4_IMG_0004.jpg"
+  },
+  "람보르기니 우라칸 LP580-2": {
+   "t": "2017 Lamborghini Huracan LP580-2 SCD 24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP580-2_SCD_24.jpg"
+  },
+  "람보르기니 우라칸 LP580-2 스파이더": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 LP610-4": {
+   "t": "2014 Lamborghini Huracan LP610-4.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_Lamborghini_Huracan_LP610-4.jpg"
+  },
+  "람보르기니 우라칸 LP610-4 스파이더": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 STO": {
+   "t": "Lamborghini Huracan STO 1X7A0297.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_STO_1X7A0297.jpg"
+  },
+  "람보르기니 우라칸 슈퍼토르페오 EVO2": {
+   "t": "Lamborghini Huracan Super Trofeo EVO2 FOS21.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Super_Trofeo_EVO2_FOS21.jpg"
+  },
+  "람보르기니 우라칸 아비오": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 에보": {
+   "t": "Lamborghini Huracán Evo GT Celebration 1X7A1627.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_GT_Celebration_1X7A1627.jpg"
+  },
+  "람보르기니 우라칸 에보 GT": {
+   "t": "Lamborghini Huracán Evo GT Celebration 1X7A1627.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_GT_Celebration_1X7A1627.jpg"
+  },
+  "람보르기니 우라칸 에보 RWD": {
+   "t": "2022 Lamborghini Huracan EVO RWD Spyder Front shot.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Huracan_EVO_RWD_Spyder_Front_shot.jpg"
+  },
+  "람보르기니 우라칸 에보 RWD 스파이더": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 에보 미노타우로": {
+   "t": "Lamborghini Huracan Super Trofeo Evo (IMG 9866).jpg",
+   "by": "Terragio67",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Super_Trofeo_Evo_(IMG_9866).jpg"
+  },
+  "람보르기니 우라칸 에보 스파이더": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 에보 플루오 캡슐": {
+   "t": "Lamborghini Huracan Super Trofeo Evo (IMG 9867).jpg",
+   "by": "Terragio67",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Super_Trofeo_Evo_(IMG_9867).jpg"
+  },
+  "람보르기니 우라칸 자이러스 LP1200": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 테크니카": {
+   "t": "Lamborghini Huracán Tecnica 1X7A7430.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg"
+  },
+  "람보르기니 우라칸 퍼포만테": {
+   "t": "Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg"
+  },
+  "람보르기니 우라칸 퍼포만테 스파이더": {
+   "t": "Lamborghini Huracan performante spider LP 640 4.jpg",
+   "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_performante_spider_LP_640_4.jpg"
+  },
+  "람보르기니 우라칸 퍼포만테 스파이더 빈첸조 에디지온": {
+   "t": "Lamborghini Huracán Performante Spider 2.jpg",
+   "by": "Mathious Ier",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Performante_Spider_2.jpg"
+  },
+  "람보르기니 우루스": {
+   "t": "Lamborghini Urus Performante 1X7A6805.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_1X7A6805.jpg"
+  },
+  "람보르기니 쿤타치 LP800": {
+   "t": "Lamborghini Countach LP 5000S 1983.jpg",
+   "by": "Palauenc05",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP_5000S_1983.jpg"
+  },
+  "람보르기니 테르조 밀레니오": {
+   "t": "Festival automobile international 2018 - Lamborghini Terzo Millennio - 015 (cropped).jpg",
+   "by": "Thesupermat",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2018_-_Lamborghini_Terzo_Millennio_-_015_(cropped).jpg"
+  },
+  "렉서스 LC500 블랙팬서 에디션": {
+   "t": "Lexus LC 500 Sport + Auto 2017 1.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lexus_LC_500_Sport_%2B_Auto_2017_1.jpg"
+  },
+  "롤스로이스 스웹테일": {
+   "t": "Rolls-Royce Sweptail front.jpg",
+   "by": "J Harwood Images",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Sweptail_front.jpg"
+  },
+  "롤스로이스 컬리넌": {
+   "t": "Rolls-Royce Cullinan 007.jpg",
+   "by": "Jengtingchen",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_007.jpg"
+  },
+  "롤스로이스 팬텀 EWB": {
+   "t": "Rolls-Royce Phantom, Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1220).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom,_Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1220).jpg"
+  },
+  "리버티워크 람보르기니 아벤타도르 리미티드에디션": {
+   "t": "Lamborghini Aventador modified by Liberty Walk Performance.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_modified_by_Liberty_Walk_Performance.jpg"
+  },
+  "리버티워크 맥라렌 650S 체르노빌": {
+   "t": "MotorExpo 2014 MMB 13 McLaren MP4-12C.jpg",
+   "by": "mattbuck (category)",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:MotorExpo_2014_MMB_13_McLaren_MP4-12C.jpg"
+  },
+  "만소리 람보르기니 우루스 베나투스": {
+   "t": "Lamborghini Urus Mansory IMG 9587.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Mansory_IMG_9587.jpg"
+  },
+  "만소리 맥라렌 720S": {
+   "t": "2018-03-06 Geneva Motor Show 2324.JPG",
+   "by": "Norbert Aepli, Switzerland (User:Noebu)",
+   "lic": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2018-03-06_Geneva_Motor_Show_2324.JPG"
+  },
+  "만소리 벤틀리 플라잉스퍼": {
+   "t": "Bentley Flying Spur Mansory.jpg",
+   "by": "Kiwipedia",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_Mansory.jpg"
+  },
+  "만소리 부가티 베이론 비베레": {
+   "t": "Bugatti Veyron Mansory Linea Vincero (14393902794).jpg",
+   "by": "Axion23",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Mansory_Linea_Vincero_(14393902794).jpg"
+  },
+  "만소리 부가티 시론 센투리아": {
+   "t": "Mansory Centuria (32415942937).jpg",
+   "by": "Alexandre Prévot from Nancy, France",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mansory_Centuria_(32415942937).jpg"
+  },
+  "만소리 아벤타도르 SVJ 카베라": {
+   "t": "Mansory, GIMS 2019, Le Grand-Saconnex (GIMS0578).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mansory,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0578).jpg"
+  },
+  "만소리 카보나도": {
+   "t": "Mansory Kitted Cars at Geneva 2014 (Ank Kumar) 01.jpg",
+   "by": "Ank Kumar",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mansory_Kitted_Cars_at_Geneva_2014_(Ank_Kumar)_01.jpg"
+  },
+  "만하트 800 람보르기니 우루스": {
+   "t": "Lamborghini Countach LPI 800-4 IMG 8019.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LPI_800-4_IMG_8019.jpg"
+  },
+  "맥라렌 570S": {
+   "t": "McLaren 570S, IAA 2017, (1Y7A3401).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_570S,_IAA_2017,_(1Y7A3401).jpg"
+  },
+  "맥라렌 570S 스파이더": {
+   "t": "McLaren 570S Spider IMG 9945.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_570S_Spider_IMG_9945.jpg"
+  },
+  "맥라렌 570S 스프린트": {
+   "t": "McLaren 570S Spider, IAA 2017, Frankfurt am Main (1Y7A2696).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_570S_Spider,_IAA_2017,_Frankfurt_am_Main_(1Y7A2696).jpg"
+  },
+  "맥라렌 600LT": {
+   "t": "McLaren 600LT Spider, GIMS 2019, Le Grand-Saconnex (GIMS1233).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_600LT_Spider,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1233).jpg"
+  },
+  "맥라렌 600LT 스파이더": {
+   "t": "2019 McLaren 600LT Spider SCD 24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_McLaren_600LT_Spider_SCD_24.jpg"
+  },
+  "맥라렌 600LT 스파이더 파이크스 피크 컬랙션": {
+   "t": "McLaren 600LT Spider, GIMS 2019, Le Grand-Saconnex (GIMS1233).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_600LT_Spider,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1233).jpg"
+  },
+  "맥라렌 650S 피카츄 에디션": {
+   "t": "McLaren 650S at the 2025 Shannons Adelaide Rally (028A4508).jpg",
+   "by": "Yu Chu Chin",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_650S_at_the_2025_Shannons_Adelaide_Rally_(028A4508).jpg"
+  },
+  "맥라렌 675LT 스파이더": {
+   "t": "McLaren 675LT Spider in Paris.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_675LT_Spider_in_Paris.jpg"
+  },
+  "맥라렌 688 MSO HS": {
+   "t": "2017 McLaren MSO HS SCD 24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2017_McLaren_MSO_HS_SCD_24.jpg"
+  },
+  "맥라렌 720S": {
+   "t": "McLaren 720S, IAA 2017, (1Y7A3406).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3406).jpg"
+  },
+  "맥라렌 720S MSO": {
+   "t": "McLaren 720S (2).jpg",
+   "by": "Alexandre Prevot",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S_(2).jpg"
+  },
+  "맥라렌 720S MSO 벨로시티": {
+   "t": "2019 McLaren MSO 720S Spider.jpg",
+   "by": "Vauxford",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_McLaren_MSO_720S_Spider.jpg"
+  },
+  "맥라렌 720S N 라고 노비텍": {
+   "t": "McLaren ABA-P14S 720S Coupe (NOVITEC 720S N-LARGO 1of15) (Ent No.20603) (24021012382).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_ABA-P14S_720S_Coupe_(NOVITEC_720S_N-LARGO_1of15)_(Ent_No.20603)_(24021012382).jpg"
+  },
+  "맥라렌 720S 스파이더": {
+   "t": "2021 McLaren 720S Spider HCC21.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_McLaren_720S_Spider_HCC21.jpg"
+  },
+  "맥라렌 720S 스파이더 MSO": {
+   "t": "2019 McLaren MSO 720S Spider.jpg",
+   "by": "Vauxford",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_McLaren_MSO_720S_Spider.jpg"
+  },
+  "맥라렌 720S 스파이더 퓨리 톱카": {
+   "t": "McLaren 720S, IAA 2017, (1Y7A3405).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3405).jpg"
+  },
+  "맥라렌 720S 실버스톤 에디션": {
+   "t": "McLaren 720S, IAA 2017, (1Y7A3405).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3405).jpg"
+  },
+  "맥라렌 765LT 스트라타": {
+   "t": "McLaren 765LT IMG 3930.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_765LT_IMG_3930.jpg"
+  },
+  "맥라렌 765LT 스파이더 노비텍": {
+   "t": "McLaren 765LT IMG 3930.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_765LT_IMG_3930.jpg"
+  },
+  "맥라렌 765LT 스파이더 카본 에디션 톱카": {
+   "t": "McLaren 765LT IMG 3930.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_765LT_IMG_3930.jpg"
+  },
+  "맥라렌 765LT 카본 에디션 톱카": {
+   "t": "McLaren 765LT IMG 3930.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_765LT_IMG_3930.jpg"
+  },
+  "맥라렌 765lt 스파이더": {
+   "t": "McLaren 765LT Spider IMG 2445 (cropped).jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_765LT_Spider_IMG_2445_(cropped).jpg"
+  },
+  "맥라렌 P1": {
+   "t": "2014 McLaren P1 3.8.jpg",
+   "by": "Chelsea Jay",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_McLaren_P1_3.8.jpg"
+  },
+  "맥라렌 P1 GTR": {
+   "t": "McLaren P1 GTR of Mike Whiddett at the 2026 Adelaide Motorsport Festival (DSCF2539).jpg",
+   "by": "Yu Chu Chin",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_P1_GTR_of_Mike_Whiddett_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2539).jpg"
+  },
+  "맥라렌 P1 LM": {
+   "t": "McLaren P1 LM SCD 24.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_P1_LM_SCD_24.jpg"
+  },
+  "맥라렌 P1 LM MSO": {
+   "t": "2014 McLaren P1 3.8.jpg",
+   "by": "Chelsea Jay",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_McLaren_P1_3.8.jpg"
+  },
+  "맥라렌 P1 MSO": {
+   "t": "2013 McLaren P1 MSO Low.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2013_McLaren_P1_MSO_Low.jpg"
+  },
+  "맥라렌 사브레": {
+   "t": "McLaren Sabre - 52216980594.jpg",
+   "by": "pelican-actor",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Sabre_-_52216980594.jpg"
+  },
+  "맥라렌 세나": {
+   "t": "McLaren Senna, GIMS 2018, Le Grand-Saconnex (1X7A0404).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna,_GIMS_2018,_Le_Grand-Saconnex_(1X7A0404).jpg"
+  },
+  "맥라렌 세나 GTR": {
+   "t": "McLaren Senna GTR, Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A0454).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR,_Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A0454).jpg"
+  },
+  "맥라렌 세나 GTR LM": {
+   "t": "McLaren Senna GTR LM (cropped).jpg",
+   "by": "pelican-actor",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM_(cropped).jpg"
+  },
+  "맥라렌 세나 LM": {
+   "t": "McLaren Senna GTR LM (cropped).jpg",
+   "by": "pelican-actor",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM_(cropped).jpg"
+  },
+  "맥라렌 세나 MSO": {
+   "t": "MSO 000 McLaren Senna.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:MSO_000_McLaren_Senna.jpg"
+  },
+  "맥라렌 세나 카본 테마 MSO": {
+   "t": "McLaren Senna MSO.jpg",
+   "by": "J Harwood Images",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_MSO.jpg"
+  },
+  "맥라렌 스피드테일": {
+   "t": "McLaren Speedtail Genf 2019 1Y7A5298.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Speedtail_Genf_2019_1Y7A5298.jpg"
+  },
+  "맥라렌 스피드테일 알버트 오마주 MSO": {
+   "t": "McLaren Speedtail Genf 2019 1Y7A5298.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_Speedtail_Genf_2019_1Y7A5298.jpg"
+  },
+  "벤츠 AMG 프로젝트 원 컨셉트": {
+   "t": "Mercedes-AMG Project One, Frankfurt (1Y7A3473).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_Project_One,_Frankfurt_(1Y7A3473).jpg"
+  },
+  "봉고 대공포 탑재형": {
+   "t": "KIA K2500 KIA BONGO HONGKONG (2).jpg",
+   "by": "Dinkun Chen",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:KIA_K2500_KIA_BONGO_HONGKONG_(2).jpg"
+  },
+  "봉고 중기관총 탑재형": {
+   "t": "KIA K2500 KIA BONGO HONGKONG (3).jpg",
+   "by": "Dinkun Chen",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:KIA_K2500_KIA_BONGO_HONGKONG_(3).jpg"
+  },
+  "봉고르기니": {
+   "t": "KIA K2500 KIA BONGO HONGKONG.jpg",
+   "by": "Dinkun Chen",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:KIA_K2500_KIA_BONGO_HONGKONG.jpg"
+  },
+  "부가티 디보": {
+   "t": "Bugatti Divo, GIMS 2019, Le Grand-Saconnex (GIMS0029).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Divo,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0029).jpg"
+  },
+  "부가티 디보 레이디버그": {
+   "t": "Bugatti Divo, GIMS 2019, Le Grand-Saconnex (GIMS0944).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Divo,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0944).jpg"
+  },
+  "부가티 라 부아튀르 누아르": {
+   "t": "Bugatti Chiron, GIMS 2018, Le Grand-Saconnex (1X7A1765).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1765).jpg"
+  },
+  "부가티 미스트랄": {
+   "t": "Bugatti Mistral at Quail 2023.jpg",
+   "by": "Prova MO",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Mistral_at_Quail_2023.jpg"
+  },
+  "부가티 베이론 그랜드 스포츠 L'OR BLANC": {
+   "t": "Bugatti Veyron Grand Sport LOr Blanc (6146896761).jpg",
+   "by": "Autoviva",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Grand_Sport_LOr_Blanc_(6146896761).jpg"
+  },
+  "부가티 베이론 그랜드 스포츠 비테세": {
+   "t": "Bugatti Veyron 16.4 – Frontansicht (3), 5. April 2012, Düsseldorf.jpg",
+   "by": "M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(3),_5._April_2012,_D%C3%BCsseldorf.jpg"
+  },
+  "부가티 베이론 그랜드 스포츠 비테츠 로드스터": {
+   "t": "Bugatti Veyron 16.4 roadster (6200433675).jpg",
+   "by": "Ben",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_roadster_(6200433675).jpg"
+  },
+  "부가티 베이론 블랙 베스": {
+   "t": "Bugatti Veyron 16.4 – Heckansicht (4), 5. April 2012, Düsseldorf.jpg",
+   "by": "M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Heckansicht_(4),_5._April_2012,_D%C3%BCsseldorf.jpg"
+  },
+  "부가티 볼리드": {
+   "t": "2024 Bugatti Bolide 4.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Bugatti_Bolide_4.jpg"
+  },
+  "부가티 볼리드 컨셉카": {
+   "t": "Bugatti-Bolide-Wikipedia.png",
+   "by": "Source: User:Saggittarius ADerivative: User:MathKnight",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti-Bolide-Wikipedia.png"
+  },
+  "부가티 비전 그란투리스모": {
+   "t": "Bugatti Vision Gran Turismo Concept rear.jpg",
+   "by": "Rutger van der Maar",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Vision_Gran_Turismo_Concept_rear.jpg"
+  },
+  "부가티 센토디에치": {
+   "t": "Bugatti Centodieci side.png",
+   "by": "pelican-actor",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Centodieci_side.png"
+  },
+  "부가티 시론": {
+   "t": "Bugatti Chiron 2019.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_2019.jpg"
+  },
+  "부가티 시론 42 에디션": {
+   "t": "Bugatti Chiron '42 Seconds'.png",
+   "by": "Obed Joshua",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_%2742_Seconds%27.png"
+  },
+  "부가티 시론 L'Ebe": {
+   "t": "Bugatti Chiron, GIMS 2018, Le Grand-Saconnex (1X7A1765).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1765).jpg"
+  },
+  "부가티 시론 누아르 엘레강스": {
+   "t": "Bugatti Chiron 110 Ans, GIMS 2019, Le Grand-Saconnex (GIMS9979).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_110_Ans,_GIMS_2019,_Le_Grand-Saconnex_(GIMS9979).jpg"
+  },
+  "부가티 시론 슈퍼 스포츠 Vague De Lumiere": {
+   "t": "Bugatti Chiron, GIMS 2018, Le Grand-Saconnex (1X7A1765).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1765).jpg"
+  },
+  "부가티 시론 슈퍼스포츠": {
+   "t": "Bugatti Chiron Royal Blue.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Royal_Blue.jpg"
+  },
+  "부가티 시론 슈퍼스포츠 300+": {
+   "t": "2020 Bugatti Chiron Super Sport 300+ Prototype Front.jpg",
+   "by": "Dylan Johnson",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Bugatti_Chiron_Super_Sport_300%2B_Prototype_Front.jpg"
+  },
+  "부가티 시론 스포츠": {
+   "t": "Bugatti Chiron 2017.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_2017.jpg"
+  },
+  "부가티 시론 스포츠 110 ANS": {
+   "t": "Bugatti Chiron 110 Ans, GIMS 2019, Le Grand-Saconnex (GIMS9979).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_110_Ans,_GIMS_2019,_Le_Grand-Saconnex_(GIMS9979).jpg"
+  },
+  "부가티 시론 스포츠 Les Legendes du Ciel": {
+   "t": "Bugatti Chiron Sport Les Legendes Du Ciel.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Sport_Les_Legendes_Du_Ciel.jpg"
+  },
+  "부가티 시론 스포츠 엘리스": {
+   "t": "Bugatti Chiron 2.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_2.jpg"
+  },
+  "부가티 시론 에르메스 에디션": {
+   "t": "Bugatti Chiron, GIMS 2018, Le Grand-Saconnex (1X7A1765).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1765).jpg"
+  },
+  "부가티 시론 퍼 스포츠": {
+   "t": "Bugatti Chiron, IAA 2017, Frankfurt (1Y7A2855).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_IAA_2017,_Frankfurt_(1Y7A2855).jpg"
+  },
+  "부가티 시론 퍼 스포츠 Vague De Lumiere": {
+   "t": "Bugatti Chiron, GIMS 2018, Le Grand-Saconnex (1X7A1765).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1765).jpg"
+  },
+  "부가티 시론 퍼 스포츠 그랑프리": {
+   "t": "Bugatti Chiron LC.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_LC.jpg"
+  },
+  "부가티 시론 프로필리": {
+   "t": "Bugatti Chiron With Lights.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_With_Lights.jpg"
+  },
+  "부가티 아틀란틱 컨셉트": {
+   "t": "Bugatti Type 57 rear.jpg",
+   "by": "Palauenc05",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_57_rear.jpg"
+  },
+  "쇼핑카트": {
+   "t": "Mini grocery toy pushcart.jpg",
+   "by": "Me (Elsa Versailles)",
+   "lic": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Mini_grocery_toy_pushcart.jpg"
+  },
+  "스포펙 롤스로이스 컬리넌": {
+   "t": "Rolls-Royce Cullinan 001.jpg",
+   "by": "Jengtingchen",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_001.jpg"
+  },
+  "시트로엥 서볼트": {
+   "t": "Citroën SurVolt.jpg",
+   "by": "Jesse-zandstra",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_SurVolt.jpg"
+  },
+  "아레스 디자인 S1": {
+   "t": "Ares S1.jpg",
+   "by": "Turning67",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ares_S1.jpg"
+  },
+  "아폴로 에보": {
+   "t": "Apollo EVO X066.jpg",
+   "by": "Zhu2005125",
+   "lic": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_EVO_X066.jpg"
+  },
+  "에스턴 마틴 발키리": {
+   "t": "Aston Martin Valkyrie, BAS 24, Brussels (P1170224-RR).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Valkyrie,_BAS_24,_Brussels_(P1170224-RR).jpg"
+  },
+  "에스턴마틴 DBS 슈퍼레제라 007 에디션": {
+   "t": "2019 Aston Martin Vantage V8 Automatic 4.0 (1).jpg",
+   "by": "Vauxford",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_Vantage_V8_Automatic_4.0_(1).jpg"
+  },
+  "에스턴마틴 벌칸": {
+   "t": "Red Aston Martin Vulcan Supercarfest.jpg",
+   "by": "MrWalkr",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_Aston_Martin_Vulcan_Supercarfest.jpg"
+  },
+  "이탈디자인 제로우노": {
+   "t": "Italdesign Zerouno Roadster Motorworld Munich 1X7A0008.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Italdesign_Zerouno_Roadster_Motorworld_Munich_1X7A0008.jpg"
+  },
+  "제네시스 에센시아 컨셉트": {
+   "t": "Genesis Essentia Concept front 4.2.18.jpg",
+   "by": "Kevauto",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Genesis_Essentia_Concept_front_4.2.18.jpg"
+  },
+  "젠보 오로라 투어": {
+   "t": "2024 Zenvo Aurora Tur (50330).jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Zenvo_Aurora_Tur_(50330).jpg"
+  },
+  "코닉세그 레제라": {
+   "t": "Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A0525).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A0525).jpg"
+  },
+  "코닉세그 아제라 RS": {
+   "t": "Koenigsegg Agera RST 2.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Agera_RST_2.jpg"
+  },
+  "코닉세그 아제라 RS1": {
+   "t": "Koenigsegg Agera, GIMS 2018 11.jpg",
+   "by": "Ank Kumar",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Agera,_GIMS_2018_11.jpg"
+  },
+  "코닉세그 제스코 어택": {
+   "t": "Koenigsegg, Auto 2024, Zurich (PANA0940).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koenigsegg,_Auto_2024,_Zurich_(PANA0940).jpg"
+  },
+  "코닉세그 제스코 엡솔루트": {
+   "t": "Koenigsegg Jesko Auto Zuerich 2023 1X7A1377.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Jesko_Auto_Zuerich_2023_1X7A1377.jpg"
+  },
+  "코닉세그 제스코 체리레드 에디션": {
+   "t": "Koenigsegg Jesko Auto Zuerich 2023 1X7A1382.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Jesko_Auto_Zuerich_2023_1X7A1382.jpg"
+  },
+  "테슬라 로드스터": {
+   "t": "Tesla roadster 2020 prototype.jpg",
+   "by": "Smnt",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_roadster_2020_prototype.jpg"
+  },
+  "테슬라 사이버트럭": {
+   "t": "2024 Tesla Cybertruck Foundation Series IMG 0634 (cropped).jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series_IMG_0634_(cropped).jpg"
+  },
+  "파가니 와이라 BC": {
+   "t": "Pagani Huayra BC Roadster, BAS 24, Brussels (P1170496).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_BC_Roadster,_BAS_24,_Brussels_(P1170496).jpg"
+  },
+  "파가니 와이라 L'Ultimo": {
+   "t": "Pagani Huayra BC Roadster, BAS 24, Brussels (P1170496).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_BC_Roadster,_BAS_24,_Brussels_(P1170496).jpg"
+  },
+  "페라리 458 스파이더": {
+   "t": "Ferrari 458 Spider.jpg",
+   "by": "Autoviva",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Spider.jpg"
+  },
+  "페라리 458 이탈리아": {
+   "t": "Poker Wallenberg Ferrari 458 Challenge Swedish GT Anderstorp 2012.jpg",
+   "by": "Green Yoshi",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Poker_Wallenberg_Ferrari_458_Challenge_Swedish_GT_Anderstorp_2012.jpg"
+  },
+  "페라리 488 피스타": {
+   "t": "Ferrari 488, Motortreff Bella Italia 2024, Munich (P1190348).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_488,_Motortreff_Bella_Italia_2024,_Munich_(P1190348).jpg"
+  },
+  "페라리 488 피스타 스파이더": {
+   "t": "Ferrari 488 Pista Spider 5.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_488_Pista_Spider_5.jpg"
+  },
+  "페라리 812 GTS": {
+   "t": "Ferrari 812 Superfast IMG 8829.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_812_Superfast_IMG_8829.jpg"
+  },
+  "페라리 F8 스파이더": {
+   "t": "Ferrari F8 Spider DSC 9069.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_Spider_DSC_9069.jpg"
+  },
+  "페라리 F8 스파이더 노비텍": {
+   "t": "Novitec 7BA-F142CE F8 Spider (NOVITEC F8 Spider N-LARGO 1of15) (Ent No.20602) (24021012384).jpg",
+   "by": "先従隗始",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Novitec_7BA-F142CE_F8_Spider_(NOVITEC_F8_Spider_N-LARGO_1of15)_(Ent_No.20602)_(24021012384).jpg"
+  },
+  "페라리 F8 트리뷰토": {
+   "t": "Ferrari F8 Tributo DSC 7013.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_Tributo_DSC_7013.jpg"
+  },
+  "페라리 F8 트리뷰토 노비텍": {
+   "t": "Osaka Auto Messe 2022 (356) - NOVITEC F8 N-Largo 1 of 15.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(356)_-_NOVITEC_F8_N-Largo_1_of_15.jpg"
+  },
+  "페라리 FXX K": {
+   "t": "2015 Ferrari FXX-K in Shanghai.jpg",
+   "by": "emperornie",
+   "lic": "CC BY-SA 2.0 it",
+   "url": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_FXX-K_in_Shanghai.jpg"
+  },
+  "페라리 FXX K EVO": {
+   "t": "Ferrari FXX-K Evo jm.jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_FXX-K_Evo_jm.jpg"
+  },
+  "페라리 SF90 스트라달레 아세토 피오라노": {
+   "t": "Ferrari SF90, BAS 24, Brussels (P1170502-RR).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90,_BAS_24,_Brussels_(P1170502-RR).jpg"
+  },
+  "페라리 SF90 스트레달레": {
+   "t": "Ferrari SF90, BAS 24, Brussels (P1170486-RR).jpg",
+   "by": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90,_BAS_24,_Brussels_(P1170486-RR).jpg"
+  },
+  "페라리 SF90 스파이더": {
+   "t": "Ferrari SF90 Spider IMG 9568.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Spider_IMG_9568.jpg"
+  },
+  "페라리 SP38 데보라": {
+   "t": "Ferrari SP38.jpg",
+   "by": "Y.Leclercq",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_SP38.jpg"
+  },
+  "페라리 라페라리": {
+   "t": "Ferrari LaFerrari GIMS 2024 1X7A2272.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_LaFerrari_GIMS_2024_1X7A2272.jpg"
+  },
+  "페라리 라페라리 아페르타": {
+   "t": "Ferrari LaFerrari Aperta (31698).jpg",
+   "by": "Calreyn88",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_LaFerrari_Aperta_(31698).jpg"
+  },
+  "페라리 로마": {
+   "t": "Ferrari Roma IMG 9620.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_IMG_9620.jpg"
+  },
+  "포드 GT LE 만소리": {
+   "t": "Ford GT Red.jpg",
+   "by": "Mannequin- from Basking Ridge, NJ, USA",
+   "lic": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ford_GT_Red.jpg"
+  },
+  "포드 GT MK2": {
+   "t": "Ford GT (2nd generation) coupes IMG 0224.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ford_GT_(2nd_generation)_coupes_IMG_0224.jpg"
+  },
+  "포르쉐 918 스파이더": {
+   "t": "A grey Porsche 918 Spider Weissach package.jpg",
+   "by": "BrackishStowaway",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:A_grey_Porsche_918_Spider_Weissach_package.jpg"
+  },
+  "현대 포터 다연장 탑재형": {
+   "t": "00 hyundai porter 003.jpg",
+   "by": "Benespit",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003.jpg"
+  },
+  "현대 포터 중기관총 탑재형": {
+   "t": "2012 Hyundai Porter 2 Hi-Super.jpg",
+   "by": "Throwawayacc222",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Porter_2_Hi-Super.jpg"
+  }
  }
 };
