@@ -212,10 +212,14 @@ function howHTML(h){
 const PH_EXT=['jpg','png','webp','jpeg','JPG','PNG','JPEG'],PH={};
 const photoName=n=>String(n).replace(/[\\/:*?"<>|]/g,'').trim();
 const photoBase=(gid,n)=>`img/${encodeURIComponent(gid)}/${encodeURIComponent(photoName(n))}`;
+// 사진 목록(img/index.json)을 한 번만 받아서 찾아요. 목록이 없을 때만 확장자별로 하나씩 확인해요.
+let PIDX=null;const pidx=()=>PIDX||(PIDX=fetch('img/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null));
 function findPhoto(gid,n){
  const k=gid+'\n'+n;if(PH[k])return PH[k];
- return PH[k]=new Promise(res=>{let i=0;const im=new Image();
-  const next=()=>{if(i>=PH_EXT.length)return res(null);const u=photoBase(gid,n)+'.'+PH_EXT[i++];im.onload=()=>res(u);im.onerror=next;im.src=u};next()})}
+ return PH[k]=pidx().then(ix=>{
+  if(ix){const e=ix[gid]&&ix[gid][photoName(n).normalize('NFC')];return e?photoBase(gid,n)+'.'+e:null}
+  return new Promise(res=>{let i=0;const im=new Image();
+   const next=()=>{if(i>=PH_EXT.length)return res(null);const u=photoBase(gid,n)+'.'+PH_EXT[i++];im.onload=()=>res(u);im.onerror=next;im.src=u};next()})})}
 // data-pg(월드컵 id)와 data-pn(후보 이름)이 붙은 요소 안의 img.ph에 사진을 채워요
 function loadPhotos(root){
  for(const el of root.querySelectorAll('[data-pg]')){const gid=el.dataset.pg;if(!gid||gid==='custom')continue;

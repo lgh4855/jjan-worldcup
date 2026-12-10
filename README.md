@@ -56,3 +56,8 @@
 - `manifest.webmanifest`, `sw.js`, `icons/`로 홈 화면 설치를 지원해요. 첫 화면 아래쪽 배너와 `install.html` 안내 페이지에서 아이폰·안드로이드별 방법을 보여줘요.
 - 안드로이드 Chrome은 "설치" 버튼 한 번으로, 아이폰은 Safari의 공유 → "홈 화면에 추가"로 설치해요. 카카오톡 같은 앱 안 브라우저에서는 외부 브라우저로 열도록 안내해요.
 - 사이트 코드를 바꾸면 `sw.js`의 `V` 값을 올려 주세요(예: `jjan-v2`). 안 올려도 페이지·코드는 새 버전을 먼저 받아요.
+
+## 사진 목록 (img/index.json)
+- 사이트는 `img/index.json`을 보고 어떤 후보에 사진이 있는지 알아요. 사진마다 확인 요청을 보내면 깃허브가 요청 과다로 막기 때문이에요.
+- 사진을 넣은 뒤 `node tools/build-photo-index.js`로 목록을 다시 만들어 주세요. 깃허브에 직접 올리면 Actions(`.github/workflows/photo-index.yml`)가 자동으로 갱신해요.
+- 사진을 빠르게 모으려면 `helper.html`(사진 넣기 도우미)을 쓰세요.
