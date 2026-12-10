@@ -76,7 +76,7 @@ $('#cnt').textContent=`월드컵 ${GENRES.length}종 · 후보 ${GENRES.reduce((
 
 genreBrowser($('#browser'),{onPick:id=>id==='custom'?openCustom():pickSize(GENRES.find(g=>g.id===id))});
 
-function sizesFor(n){const r=[];for(let s=4;s<=n;s*=2)r.push(s);return r.slice(-3)}
+const sizesFor=sizeOptions;
 function pickSize(g){
  const ss=sizesFor(g.items.length);
  modal(`<h2>${g.e} ${esc(g.t)}</h2><p>${esc(g.d)} — 몇 강으로 할까요?</p>

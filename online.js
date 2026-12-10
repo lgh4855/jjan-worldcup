@@ -162,9 +162,9 @@ function modeBox(){
  const pt=`<label class="party roomparty"><input type="checkbox" id="rparty"${party()?' checked':''}> <span>술자리 모드<small>랜덤 미션 카드 · 벌주 안내 · 술고래 순위</small></span></label>`;
  return `<h2 class="pick">어떻게 할까요?</h2><div class="modesel">${Object.entries(MODES).map(([k,v])=>`<button type="button" data-mode="${k}" class="${k}${k===m?' on':''}" aria-pressed="${k===m}"><span class="em">${v.em}</span><b>${v.name}</b><small>${v.short}</small></button>`).join('')}</div>${pt}`}
 function pickSize(g){
- const ss=[];for(let s=4;s<=g.items.length;s*=2)ss.push(s);
+ const ss=sizeOptions(g.items.length);
  modal(`<h2>${esc(g.e)} ${esc(g.t)}</h2><p>${MODES[M()].em} ${MODES[M()].name} · 몇 강으로 할까요? 시작하면 모두의 화면이 바로 넘어가요.</p>
- <div class="sizes">${ss.slice(-3).map(s=>`<button data-s="${s}">${s}강</button>`).join('')}</div><button class="btn alt" data-x>취소</button>`,b=>{if(b.dataset.s)startGame(g,+b.dataset.s)})}
+ <div class="sizes">${ss.map(s=>`<button data-s="${s}">${s}강</button>`).join('')}</div><button class="btn alt" data-x>취소</button>`,b=>{if(b.dataset.s)startGame(g,+b.dataset.s)})}
 function customGame(){
  modal(`<h2>✏️ 나만의 월드컵</h2><input type="text" id="cT" maxlength="30" placeholder="제목 (예: 우리 과 최고의 MT 장소)">
  <p>후보를 한 줄에 하나씩, 최소 4개. 맨 앞에 이모지를 붙이면 그림으로 나와요. (온라인 모드는 사진 없이 글자만)</p>
