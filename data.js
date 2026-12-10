@@ -209,6 +209,8 @@ function howHTML(h){
 // ---------- 후보 사진 ----------
 // img/<월드컵 id>/<후보 이름>.jpg (png, webp도 됨) 파일이 있으면 이모지 대신 사진을 보여줘요.
 // 파일 이름에 쓸 수 없는 문자(\ / : * ? " < > |)는 빼고 저장하세요.
+// 행동·상황·개념이 후보라 일부러 이모지로만 두는 월드컵 (사진 넣기 도우미에서 빠져요)
+const EMOJI_WC=new Set(['worst','ideal','power','dormvillain','roommate10y','roommatehabit','pseudo','conspiracy','oldplay','drunkppl','introvert','holiday','school','awkward','driver','flutter','worstgift','million','game']);
 const PH_EXT=['jpg','png','webp','jpeg','JPG','PNG','JPEG'],PH={};
 const photoName=n=>String(n).replace(/[\\/:*?"<>|]/g,'').trim();
 const photoBase=(gid,n)=>`img/${encodeURIComponent(gid)}/${encodeURIComponent(photoName(n))}`;
