@@ -50,6 +50,7 @@
 .rc{position:relative;flex:none}.rc img{width:56px;height:42px;object-fit:cover;border-radius:6px;display:block}
 .rc button{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;border:0;background:#000b;color:#fff;font-size:11px;line-height:20px;padding:0;cursor:pointer}
 .extok{display:inline-block;background:var(--soju);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px}
+.how .btn{font:inherit;font-weight:700;border-radius:99px;border:0;background:var(--soju);color:#fff;padding:10px 16px;cursor:pointer}
 .empty{padding:40px 0;text-align:center;color:var(--mute)}
 </style>
 </head>
@@ -78,6 +79,23 @@
       <li>다 모으면 아래 <b>묶어서 받기</b>를 눌러 ZIP 파일을 받아요. 그 파일을 Claude에게 보내주면 사이트에 넣어 줘요.</li>
     </ol>
     <p style="margin:8px 0 0;color:var(--mute)">모은 사진은 이 브라우저에 저장돼서, 창을 닫았다 와도 그대로 남아 있어요.</p>
+  </div>
+  <div class="how" id="auto">
+    <b>☁️ 자동 등록</b> <span id="autoState"></span>
+    <p style="margin:6px 0 0">켜 두면 모은 사진이 <b>5장마다</b>, 그리고 월드컵을 다 채우면 바로 사이트에 올라가요. ZIP을 받아서 보낼 필요가 없어요. 올라간 뒤 1~2분이면 게임에 보여요.</p>
+    <details id="autoSet" style="margin-top:8px"><summary style="cursor:pointer;font-weight:700">처음 한 번 설정하기 (깃허브 업로드 열쇠)</summary>
+    <ol>
+      <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener"><b>깃허브 토큰 만들기</b></a>를 열어요. (깃허브에 로그인돼 있어야 해요)</li>
+      <li><b>Token name</b>에 <code>jjan-photos</code>, <b>Expiration</b>은 원하는 기간을 골라요.</li>
+      <li><b>Repository access</b>에서 <b>Only select repositories</b> → <code>jjan-worldcup</code>만 골라요.</li>
+      <li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b>를 <b>Read and write</b>로 바꿔요.</li>
+      <li>맨 아래 <b>Generate token</b>을 누르고, 나온 <code>github_pat_…</code> 글자를 복사해 아래 칸에 붙여 넣어요.</li>
+    </ol>
+    <p style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0"><input id="tok" type="password" autocomplete="off" placeholder="github_pat_… 붙여 넣기" style="flex:1;min-width:220px;font:inherit;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)">
+    <button type="button" id="tokSave" class="btn">저장하고 확인</button><button type="button" id="tokDel" class="btn" hidden>열쇠 지우기</button></p>
+    <p style="margin:6px 0 0;color:var(--mute);font-size:13px">열쇠는 이 브라우저에만 저장되고 깃허브 말고는 어디에도 보내지 않아요. 이 저장소에 사진 올리기만 되는 열쇠라 다른 저장소나 계정 설정은 못 건드려요. 다른 사람에게 보여 주지 마세요.</p>
+    </details>
+    <p style="margin:8px 0 0"><button type="button" id="upNow" class="btn" hidden>지금 사이트에 올리기</button> <span id="upMsg" style="font-size:14px"></span></p>
   </div>
   <div class="bar2">
     <select id="wsel" aria-label="월드컵 고르기"></select>
@@ -145,7 +163,7 @@ async function render(){
  cards=G.items.map((it,i)=>({it,site:have[i]})).filter(c=>!c.site&&!saved.has(DBK(G.id,c.it.n)));
  $('#cnt').textContent=`사진 필요 ${cards.length}개 / 전체 ${G.items.length}개`;
  recent();
- if(!cards.length){grid.innerHTML='<p class="empty">🎉 이 월드컵은 사진이 다 찼어요! 아래 <b>묶어서 받기</b>를 눌러 주세요.</p>';post({jj:'done'});return}
+ if(!cards.length){grid.innerHTML=`<p class="empty">🎉 이 월드컵은 사진이 다 찼어요! ${TOK?'자동으로 사이트에 올려요.':'아래 <b>묶어서 받기</b>를 눌러 주세요.'}</p>`;post({jj:'done'});if(TOK)flush(true);return}
  grid.innerHTML=cards.map((c,i)=>{const n=c.it.n,qq=encodeURIComponent(n);
   return `<div class="cd" data-i="${i}" tabindex="0">
    <div class="pic" data-pick="${i}"><span class="hint"><span class="em">${esc(c.it.e)}</span>여기를 누르고 <b>붙여넣기</b><br>또는 사진을 끌어다 놓기</span></div>
@@ -167,10 +185,48 @@ function setActive(i){active=i;document.querySelectorAll('.cd.on').forEach(e=>e.
 async function take(i,blob,gid,name){
  if(!name){if(i<0||!cards[i])return toast('먼저 사진을 넣을 카드를 눌러 주세요');name=cards[i].it.n;gid=G.id}
  if(!blob||!/^image\//.test(blob.type))return toast('이미지가 아니에요. 사진 자체를 "이미지 복사" 해 주세요');
- try{const j=await fit(blob);await put(gid,name,j);await refreshSaved();toast(`✅ ${name} 완료`);
+ try{const j=await fit(blob);await put(gid,name,j);await refreshSaved();toast(`✅ ${name} 완료`);flush(false);
   if(G&&gid===G.id){await render();await buildSelect(G.id);
    if(lastEngine&&cards[0])post({jj:'target',gid:G.id,name:cards[0].it.n,engine:lastEngine,go:true})}}
  catch(e){toast('이 사진은 읽을 수 없어요. 다른 사진으로 해 주세요')}}
+
+/* ---- 자동 등록: 깃허브에 사진을 한 번의 커밋으로 올려요 ---- */
+const REPO='lgh4855/jjan-worldcup',BR='main',API='https://api.github.com/repos/'+REPO;
+let TOK=localStorage.getItem('jj-gh-token')||'',uploading=false;const uploaded=new Set();
+const gh=async(p,o={})=>{const r=await fetch(p.startsWith('http')?p:API+p,{...o,headers:{Authorization:'Bearer '+TOK,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(o.body?{'Content-Type':'application/json'}:{})}});
+ if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,120));return r.status===204?null:r.json()};
+const b64=async blob=>{const u=new Uint8Array(await blob.arrayBuffer());let s='';for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+const utf8b64=t=>btoa(unescape(encodeURIComponent(t)));
+async function autoUI(){const on=!!TOK;$('#autoState').innerHTML=on?'<span class="extok">✅ 켜짐</span>':'<span style="color:var(--mute);font-size:13px">꺼짐</span>';
+ $('#tokDel').hidden=!on;$('#upNow').hidden=!on;$('#autoSet').open=!on&&false}
+$('#tokSave').onclick=async()=>{const t=$('#tok').value.trim();if(!t)return toast('열쇠를 붙여 넣어 주세요');TOK=t;
+ try{const r=await gh('');if(!r.permissions||!r.permissions.push)throw new Error('권한');localStorage.setItem('jj-gh-token',t);$('#tok').value='';toast('✅ 자동 등록이 켜졌어요');$('#autoSet').open=false;autoUI();flush(true)}
+ catch(e){TOK=localStorage.getItem('jj-gh-token')||'';toast(String(e.message).includes('권한')||String(e.message).startsWith('404')?'이 열쇠로는 jjan-worldcup에 올릴 수 없어요. Contents를 Read and write로 했는지 확인해 주세요':'열쇠가 맞지 않아요. 다시 복사해 주세요')}};
+$('#tokDel').onclick=()=>{localStorage.removeItem('jj-gh-token');TOK='';autoUI();toast('열쇠를 지웠어요. 자동 등록이 꺼졌어요')};
+$('#upNow').onclick=()=>flush(true);
+async function flush(force){
+ if(!TOK||uploading)return;const keys=[...saved];if(!keys.length){if(force)toast('올릴 사진이 없어요');return}
+ if(!force&&keys.length<5)return;
+ uploading=true;$('#upMsg').textContent=`⏳ ${keys.length}장 올리는 중…`;
+ try{
+  const ref=await gh(`/git/ref/heads/${BR}`);const head=ref.object.sha;const cm=await gh(`/git/commits/${head}`);
+  const tree=[];const ix=await gh(`/contents/img/index.json?ref=${BR}`).then(f=>JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,'')))))).catch(()=>({}));
+  for(const k of keys){const [g,n]=k.split('\n');const blob=await getB(g,n);if(!blob)continue;
+   const bl=await gh('/git/blobs',{method:'POST',body:JSON.stringify({content:await b64(blob),encoding:'base64'})});
+   tree.push({path:`img/${g}/${photoName(n)}.jpg`,mode:'100644',type:'blob',sha:bl.sha});(ix[g]=ix[g]||{})[photoName(n).normalize('NFC')]='jpg'}
+  const ib=await gh('/git/blobs',{method:'POST',body:JSON.stringify({content:utf8b64(JSON.stringify(ix)),encoding:'base64'})});
+  tree.push({path:'img/index.json',mode:'100644',type:'blob',sha:ib.sha});
+  const nt=await gh('/git/trees',{method:'POST',body:JSON.stringify({base_tree:cm.tree.sha,tree})});
+  const gs=[...new Set(keys.map(k=>k.split('\n')[0]))].join(', ');
+  const nc=await gh('/git/commits',{method:'POST',body:JSON.stringify({message:`사진 넣기 도우미로 사진 ${tree.length-1}장 추가 (${gs})`,tree:nt.sha,parents:[head]})});
+  await gh(`/git/refs/heads/${BR}`,{method:'PATCH',body:JSON.stringify({sha:nc.sha})});
+  for(const k of keys){const [g,n]=k.split('\n');uploaded.add(k);(IX[g]=IX[g]||{})[photoName(n).normalize('NFC')]='jpg';PH[g+'\n'+n]=Promise.resolve(photoBase(g,n)+'.jpg');await del(g,n)}
+  await refreshSaved();recent();buildSelect(G&&G.id);
+  $('#upMsg').textContent=`✅ ${keys.length}장 올렸어요. 1~2분 뒤 게임에 보여요.`;toast(`☁️ ${keys.length}장 사이트에 올렸어요`)}
+ catch(e){$('#upMsg').textContent='올리기에 실패했어요: '+e.message+' · 잠시 뒤 "지금 사이트에 올리기"를 눌러 주세요';
+  if(String(e.message).startsWith('401'))toast('열쇠가 만료됐거나 지워졌어요. 새 열쇠를 넣어 주세요')}
+ finally{uploading=false}}
+autoUI();
 /* ---- 방금 넣은 사진: 잘못 넣었으면 ✕로 빼면 다시 목록에 돌아와요 ---- */
 async function recent(){const box=$('#recent');if(!box||!G)return;const ks=[...saved].filter(k=>k.startsWith(G.id+'\n')).slice(-12).reverse();
  if(!ks.length){box.innerHTML='';box.hidden=true;return}box.hidden=false;
