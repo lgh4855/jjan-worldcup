@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>사진 받는 중 · 짠! 월드컵</title>
+<style>body{margin:0;display:grid;place-items:center;height:100vh;font:700 16px sans-serif;background:#fff8ef;color:#2b1a10}</style></head>
+<body><p id="m">📸 사진을 도우미로 보내는 중…</p>
+<script>
+// 북마크 버튼(사진 집게)이 연 작은 창이에요. 받은 사진 주소를 같은 사이트의 도우미 탭으로 넘기고 바로 닫혀요.
+const u=decodeURIComponent(location.hash.slice(1));
+if(u){const ch=new BroadcastChannel('jj-helper');ch.postMessage({type:'img',u,t:Date.now()});
+ try{localStorage.setItem('jj-helper-inbox',JSON.stringify({u,t:Date.now()}))}catch(e){}
+ document.getElementById('m').textContent='✅ 보냈어요!';setTimeout(()=>window.close(),400)}
+else document.getElementById('m').textContent='보낼 사진이 없어요.';
+</script></body></html>

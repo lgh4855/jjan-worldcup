@@ -44,6 +44,7 @@
 .dock button:disabled{opacity:.4;cursor:default}
 .toast2{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;z-index:20;pointer-events:none;opacity:0;transition:opacity .2s}
 .toast2.show{opacity:1}
+.bmk{display:inline-block;background:var(--tent);color:#fff;font-weight:900;text-decoration:none;padding:10px 18px;border-radius:99px;cursor:grab;margin-right:8px}
 .empty{padding:40px 0;text-align:center;color:var(--mute)}
 </style>
 </head>
@@ -52,6 +53,17 @@
   <a class="back" href="./">← 짠! 월드컵으로</a>
   <h1>📸 사진 넣기 도우미</h1>
   <p class="lead">사진이 아직 없는 월드컵과 후보만 보여요. 후보마다 검색 버튼을 눌러 마음에 드는 사진을 복사하고, 돌아와서 붙여 넣기만 하면 돼요. 파일 이름은 자동으로 맞춰져요.</p>
+  <div class="how" id="clip">
+    <b>🖱️ 이미지를 누르면 바로 들어오게 (컴퓨터용 · 추천)</b>
+    <ol>
+      <li>아래 <b>짠! 사진 집게</b> 버튼을 브라우저 북마크바로 <b>끌어다 놓아요</b>. 처음 한 번만 하면 돼요. 북마크바가 안 보이면 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>(맥은 <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>)를 눌러요.</li>
+      <li>카드의 <b>구글</b>/<b>네이버</b> 버튼으로 검색을 연 다음, 북마크바의 <b>짠! 사진 집게</b>를 한 번 눌러 켜요.</li>
+      <li>사진을 눌러 크게 연 뒤 그 큰 사진을 누르면, 이 탭의 주황 테두리 카드에 바로 들어가요. 그다음 카드의 검색으로 넘어가 같은 방법으로 계속해요.</li>
+    </ol>
+    <p style="margin:10px 0 0"><a class="bmk" href="javascript:(()=&gt;{if(window.__jj)return;window.__jj=1;const b=document.createElement(&#x27;div&#x27;);b.style.cssText=&#x27;position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:2147483647;background:#ff5a1f;color:#fff;padding:10px 18px;border-radius:99px;font:700 14px sans-serif;box-shadow:0 4px 16px #0006;pointer-events:none&#x27;;const say=t=&gt;b.textContent=t;say(&#x27;📸 짠! 사진 집게 켜짐 · 큰 사진을 누르면 도우미로 보내요 · Esc로 끄기&#x27;);document.body.appendChild(b);const H=&#x27;https://lgh4855.github.io/jjan-worldcup/helper-recv.html#&#x27;;const big=im=&gt;{let u=im.currentSrc||im.src;return u};function pick(e){const t=[...document.elementsFromPoint(e.clientX,e.clientY)].find(x=&gt;x.tagName===&#x27;IMG&#x27;);if(!t)return;if((t.naturalWidth||t.width)&lt;300){say(&#x27;작은 미리보기예요 · 사진을 열어 크게 보이면 그걸 눌러 주세요&#x27;);return}e.preventDefault();e.stopPropagation();window.open(H+encodeURIComponent(big(t)),&#x27;jjrecv&#x27;,&#x27;width=320,height=160&#x27;);say(&#x27;✅ 보냈어요! 다음 후보 사진도 누르세요 · Esc로 끄기&#x27;)}document.addEventListener(&#x27;click&#x27;,pick,true);document.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Escape&#x27;){document.removeEventListener(&#x27;click&#x27;,pick,true);b.remove();window.__jj=0}})})()" onclick="event.preventDefault();toast('클릭이 아니라 북마크바로 끌어다 놓아 주세요')">📸 짠! 사진 집게</a>
+    <span style="color:var(--mute);font-size:13px">← 이 버튼을 북마크바로 끌어다 놓기</span></p>
+    <p style="margin:6px 0 0;color:var(--mute);font-size:13px">사진 주소를 받아서 이 탭에서 사진으로 바꿔요. 아주 가끔 사이트가 막아 둔 사진은 안 들어올 수 있어요. 그럴 땐 다른 사진을 누르거나 "이미지 복사 → 붙여넣기"를 써요.</p>
+  </div>
   <div class="how">
     <b>이렇게 하면 빨라요</b>
     <ol>
@@ -151,10 +163,26 @@ async function take(i,blob){if(i<0||!cards[i])return toast('먼저 사진을 넣
   const nx=cards.findIndex((c,k)=>k>i&&!saved.has(DBK(G.id,c.it.n)));if(nx>=0)setActive(nx)}
  catch(e){toast('이 사진은 읽을 수 없어요. 다른 사진으로 해 주세요')}}
 
+/* ---- 사진 주소로 받기: 사진 집게·주소 붙여넣기·끌어다 놓기 ---- */
+async function urlToBlob(u){
+ if(/^data:image\//.test(u))return (await fetch(u)).blob();
+ const tries=[`https://wsrv.nl/?url=${encodeURIComponent(u)}&w=1200&output=jpg`,u];
+ for(const t of tries){try{const r=await fetch(t,{mode:'cors'});if(r.ok){const b=await r.blob();if(b.type.startsWith('image/'))return b}}catch(e){}}
+ return null}
+async function takeUrl(i,u){if(i<0||!cards[i])return toast('먼저 사진을 넣을 카드를 눌러 주세요');
+ toast('사진 가져오는 중…');const b=await urlToBlob(u);if(!b)return toast('이 사진은 사이트가 막아 뒀어요. 다른 사진을 눌러 주세요');take(i,b)}
+const urlFrom=dt=>{const l=dt.getData('text/uri-list')||'';const h=dt.getData('text/html')||'';const m=h.match(/<img[^>]+src=["']([^"']+)/i);
+ const t=dt.getData('text/plain')||'';return (m&&m[1])||l.split('\n').find(x=>/^(https?:|data:image)/.test(x))||(/^(https?:\/\/|data:image)/.test(t.trim())?t.trim():'')};
+let lastT=0;
+const onImg=d=>{if(!d||!d.u||d.t<=lastT)return;lastT=d.t;takeUrl(active,d.u)};
+try{new BroadcastChannel('jj-helper').onmessage=e=>e.data&&e.data.type==='img'&&onImg(e.data)}catch(e){}
+addEventListener('storage',e=>{if(e.key==='jj-helper-inbox'&&e.newValue)try{onImg(JSON.parse(e.newValue))}catch(_){}});
+
 /* ---- 붙여넣기 · 끌어다 놓기 · 사진 고르기 ---- */
 document.addEventListener('paste',e=>{const it=[...(e.clipboardData?.items||[])].find(x=>x.type.startsWith('image/'));
- if(it){e.preventDefault();take(active,it.getAsFile())}
- else if(e.clipboardData?.getData('text'))toast('글자가 복사돼 있어요. 사진에서 "이미지 복사"를 눌러 주세요')});
+ if(it){e.preventDefault();take(active,it.getAsFile());return}
+ const u=e.clipboardData&&urlFrom(e.clipboardData);if(u){e.preventDefault();takeUrl(active,u);return}
+ if(e.clipboardData?.getData('text'))toast('글자가 복사돼 있어요. 사진에서 "이미지 복사"를 눌러 주세요')});
 $('#grid').addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){const i=+d.dataset.del;del(G.id,cards[i].it.n).then(refreshSaved).then(()=>show(i));return}
  const a=e.target.closest('[data-act]');if(a){setActive(+a.dataset.act);return}
  const p=e.target.closest('[data-pick]');if(p){const i=+p.dataset.pick;if(active===i&&matchMedia('(pointer:coarse)').matches){pickFor=i;$('#fpick').click()}else{setActive(i);if(matchMedia('(pointer:coarse)').matches){pickFor=i;$('#fpick').click()}}return}
@@ -162,7 +190,7 @@ $('#grid').addEventListener('click',e=>{const d=e.target.closest('[data-del]');i
 let pickFor=-1;$('#fpick').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)take(pickFor,f)};
 $('#grid').addEventListener('dragover',e=>{if(e.target.closest('.cd'))e.preventDefault()});
 $('#grid').addEventListener('drop',e=>{const c=e.target.closest('.cd');if(!c)return;e.preventDefault();const f=[...e.dataTransfer.files].find(x=>x.type.startsWith('image/'));
- const i=+c.dataset.i;setActive(i);if(f)take(i,f);else toast('파일로 끌어다 놓거나 "이미지 복사" 후 붙여 넣어 주세요')});
+ const i=+c.dataset.i;setActive(i);if(f)return take(i,f);const u=urlFrom(e.dataTransfer);if(u)return takeUrl(i,u);toast('사진을 끌어다 놓거나 "이미지 복사" 후 붙여 넣어 주세요')});
 
 /* ---- ZIP으로 묶어서 받기: img/<월드컵>/<후보>.jpg 구조 그대로 ---- */
 async function download(onlyThis){
