@@ -61,3 +61,8 @@
 - 사이트는 `img/index.json`을 보고 어떤 후보에 사진이 있는지 알아요. 사진마다 확인 요청을 보내면 깃허브가 요청 과다로 막기 때문이에요.
 - 사진을 넣은 뒤 `node tools/build-photo-index.js`로 목록을 다시 만들어 주세요. 깃허브에 직접 올리면 Actions(`.github/workflows/photo-index.yml`)가 자동으로 갱신해요.
 - 사진을 빠르게 모으려면 `helper.html`(사진 넣기 도우미)을 쓰세요.
+
+## 짠! 사진 집게 (extension/)
+- 사진 넣기 도우미와 함께 쓰는 크롬 확장 프로그램이에요. 도우미의 구글·네이버 버튼으로 연 검색에서 사진을 한 번 누르면 도우미에 들어가고, 검색 탭이 다음 후보로 넘어가요.
+- 설치: `jjan-clip.zip`을 받아 압축을 풀고 → `chrome://extensions` → 개발자 모드 → "압축해제된 확장 프로그램을 로드".
+- `extension/`을 고치면 `cd extension && zip -r ../jjan-clip.zip .`로 다시 묶어 주세요.

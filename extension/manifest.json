@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "짠! 월드컵 사진 집게",
+  "version": "1.0",
+  "description": "짠! 월드컵 사진 넣기 도우미에서 연 구글·네이버 이미지 검색에서 사진을 한 번 누르면 바로 도우미에 들어가요.",
+  "icons": {"128": "icon.png"},
+  "background": {"service_worker": "bg.js"},
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {"matches": ["https://lgh4855.github.io/jjan-worldcup/helper.html*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["helper-bridge.js"], "run_at": "document_start"},
+    {"matches": ["https://www.google.com/*", "https://www.google.co.kr/*", "https://search.naver.com/*"], "js": ["search.js"], "run_at": "document_idle"}
+  ]
+}
