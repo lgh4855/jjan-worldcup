@@ -4022,6 +4022,186 @@ const CREDITS={
       "by": "hey skinny",
       "lic": "CC BY-NC 2.0",
       "url": "https://www.flickr.com/photos/70849827@N00/1076575492"
+    },
+    "팔도 왕뚜껑": {
+      "t": "Paldo Wang Tukong 01.jpg",
+      "by": "Exj",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Paldo_Wang_Tukong_01.jpg"
+    },
+    "농심 육개장사발면": {
+      "t": "Nongshim Yukejang Bowl Noodle Soup 20201111 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Yukejang_Bowl_Noodle_Soup_20201111_002.jpg"
+    },
+    "삼양 불닭볶음면": {
+      "t": "Buldak Ramen 20210114 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Buldak_Ramen_20210114_002.jpg"
+    },
+    "농심 얼큰한너구리": {
+      "t": "Nongshim Neoguri 20201112 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Neoguri_20201112_002.jpg"
+    },
+    "농심 올리브짜파게티": {
+      "t": "Nongshim Chapagetti 20201120 003.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Chapagetti_20201120_003.jpg"
+    },
+    "팔도 비빔면": {
+      "t": "Paldo Bibim men 20201123 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Paldo_Bibim_men_20201123_002.jpg"
+    },
+    "오뚜기 진라면": {
+      "t": "Jin Ramen (mild) 20210731 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jin_Ramen_%28mild%29_20210731_002.jpg"
+    },
+    "오뚜기 참깨라면": {
+      "t": "Sesame Ramen (Ottogi) 20210908 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sesame_Ramen_%28Ottogi%29_20210908_002.jpg"
+    },
+    "농심 튀김우동큰사발": {
+      "t": "Tempura Udon Big Bowl (Nongshim) 20210626 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tempura_Udon_Big_Bowl_%28Nongshim%29_20210626_002.jpg"
+    },
+    "농심 신라면 블랙": {
+      "t": "Nongshim Shin Ramyun black 20201123 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Shin_Ramyun_black_20201123_002.jpg"
+    },
+    "오뚜기 열라면": {
+      "t": "Yeul Ramen 20210817 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Yeul_Ramen_20210817_002.jpg"
+    },
+    "오뚜기 진짬뽕": {
+      "t": "Ottugi jinjjambbong 20201112 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ottugi_jinjjambbong_20201112_002.jpg"
+    },
+    "농심 사리곰탕면": {
+      "t": "Sarigomtangmyun 20201128 003.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sarigomtangmyun_20201128_003.jpg"
+    },
+    "농심 멸치칼국수": {
+      "t": "Nongshim Anchovy Kal Guk Soo 20201211 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Anchovy_Kal_Guk_Soo_20201211_002.jpg"
+    },
+    "오뚜기 오동통면": {
+      "t": "Odongtong Ramen 20210905 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Odongtong_Ramen_20210905_002.jpg"
+    },
+    "팔도 틈새라면": {
+      "t": "Teum-Sae Ramen (Paldo) 20210817 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Teum-Sae_Ramen_%28Paldo%29_20210817_002.jpg"
+    },
+    "농심 짜왕": {
+      "t": "Nongshim zha wang 20201024 003.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_zha_wang_20201024_003.jpg"
+    },
+    "농심 무파마탕면": {
+      "t": "Nongshim Mupama Tangmyun 20210107 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Mupama_Tangmyun_20210107_002.jpg"
+    },
+    "농심 사천요리짜파게티": {
+      "t": "Nongshim Sacheon Chapagetti 20210105 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Sacheon_Chapagetti_20210105_002.jpg"
+    },
+    "농심 오징어짬뽕": {
+      "t": "Squid Champong ramyun 20210114 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Squid_Champong_ramyun_20210114_002.jpg"
+    },
+    "농심 메밀소바": {
+      "t": "Soba Noodles (Nongshim) 20210610 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Soba_Noodles_%28Nongshim%29_20210610_002.jpg"
+    },
+    "삼양 맛있는라면": {
+      "t": "Assorted Vegetable Ramen (Samyang) 20210825 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Assorted_Vegetable_Ramen_%28Samyang%29_20210825_002.jpg"
+    },
+    "농심 둥지냉면": {
+      "t": "Doongji Cold Noodles 20210817 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Doongji_Cold_Noodles_20210817_002.jpg"
+    },
+    "팔도 꼬꼬면": {
+      "t": "King Cup Kokomen (Chicken Flavor) 20210627 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:King_Cup_Kokomen_%28Chicken_Flavor%29_20210627_002.jpg"
+    },
+    "삼양 나가사끼짬뽕": {
+      "t": "Nagasaki Champong (Samyang) 20210827 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nagasaki_Champong_%28Samyang%29_20210827_002.jpg"
+    },
+    "삼양 올리브짜짜로니": {
+      "t": "Samyangfoods Chacharoni 20201103 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samyangfoods_Chacharoni_20201103_002.jpg"
+    },
+    "오뚜기 카레라면": {
+      "t": "Ottogi Curry noodle 20210908 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ottogi_Curry_noodle_20210908_002.jpg"
+    },
+    "삼양 쇠고기면": {
+      "t": "Sogokimyun (Samyang) 20210827 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sogokimyun_%28Samyang%29_20210827_002.jpg"
+    },
+    "농심 후루룩 국수": {
+      "t": "Nongshim Hooroorook Noodles 20210827 003.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Hooroorook_Noodles_20210827_003.jpg"
+    },
+    "삼양 수타면": {
+      "t": "Sutah Ramen (Samyang) 20210827 002.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sutah_Ramen_%28Samyang%29_20210827_002.jpg"
     }
   },
   "supercar": {
@@ -5392,6 +5572,114 @@ const CREDITS={
       "by": "Throwawayacc222",
       "lic": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Porter_2_Hi-Super.jpg"
+    },
+    "부가티 시론 퍼 스포츠 스트롬트루퍼 에디션": {
+      "t": "Bugatti Chiron Pur Sport.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Pur_Sport.jpg"
+    },
+    "람보르기니 아벤타도르 로드스터 50주년": {
+      "t": "Osaka Auto Messe 2014 (166) ADV1 - Lamborghini Aventador LP700-4 Roadster 50 Anniversario.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2014_%28166%29_ADV1_-_Lamborghini_Aventador_LP700-4_Roadster_50_Anniversario.JPG"
+    },
+    "유모차": {
+      "t": "Stroller or pram pic5.JPG",
+      "by": "Alf van Beem",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stroller_or_pram_pic5.JPG"
+    },
+    "메르세데스 마이바르 비전 6 카브리올레": {
+      "t": "Mercedes-Benz Vision Maybach 6 Cabriolet Concept.jpg",
+      "by": "Rutger van der Maar",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Vision_Maybach_6_Cabriolet_Concept.jpg"
+    },
+    "페라리 J50": {
+      "t": "J50 at London Design Museum 2018.jpg",
+      "by": "Surreal Name Given",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:J50_at_London_Design_Museum_2018.jpg"
+    },
+    "페라리 SF90 스파이더 아세토 피오라노": {
+      "t": "Ferrari SF90 Spider Assetto Fiorano.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Spider_Assetto_Fiorano.jpg"
+    },
+    "아폴로 애로우": {
+      "t": "Apollo Arrow (52).JPG",
+      "by": "El monty",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apollo_Arrow_%2852%29.JPG"
+    },
+    "2021 롤스로이스 고스트": {
+      "t": "Rolls-Royce Ghost II IAA 2021 1X7A0008.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_II_IAA_2021_1X7A0008.jpg"
+    },
+    "페라리 SP3 데이토나": {
+      "t": "Ferrari Daytona SP3 front side at CF 2022.jpg",
+      "by": "Prova MO",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg"
+    },
+    "2021 롤스로이스 고스트 EWB": {
+      "t": "Rolls-Royce Ghost Extended II Black (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_Extended_II_Black_%281%29.jpg"
+    },
+    "맥라렌 P1 프로토타입": {
+      "t": "McLaren P1 Concept (front quarter).JPG",
+      "by": "Overlaet",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:McLaren_P1_Concept_%28front_quarter%29.JPG"
+    },
+    "나란 하이퍼 쿠페": {
+      "t": "2024 Naran Hyper Coupe SP24 Front.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Naran_Hyper_Coupe_SP24_Front.jpg"
+    },
+    "맥라렌 720S GT3X": {
+      "t": "McLaren 720S GT3X.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:McLaren_720S_GT3X.jpg"
+    },
+    "2021 메르세데스 마이바흐 S680": {
+      "t": "Mercedes-Maybach S 680 (Z223) 1X7A1856.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_S_680_%28Z223%29_1X7A1856.jpg"
+    },
+    "리막 C2": {
+      "t": "Rimac Nevera.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera.jpg"
+    },
+    "맥라렌 600LT 코멧 페이드 MSO": {
+      "t": "McLaren 600LT MSO.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:McLaren_600LT_MSO.jpg"
+    },
+    "아폴로 인텐사 이모지온": {
+      "t": "2022 Apollo Intensa Emozione Purple Dragon Petersen Automotive Museum.jpg",
+      "by": "TaurusEmerald",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_Apollo_Intensa_Emozione_Purple_Dragon_Petersen_Automotive_Museum.jpg"
+    },
+    "2021 쉐보레 콜벳 스팅레이 컨버터블": {
+      "t": "2024 Chevrolet Corvette C8 Stingray Convertible A.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Corvette_C8_Stingray_Convertible_A.jpg"
     }
   },
   "snack": {
@@ -5574,6 +5862,1132 @@ const CREDITS={
       "by": "Garry Knight from London, England",
       "lic": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Churros_en_vasos_en_Londres_-_A_Taste_of_Spain.jpg"
+    },
+    "매운 새우깡": {
+      "t": "HK Korean food product 農心集團 Nong Shim Shrimp Snack spicy May-2013.JPG",
+      "by": "Pamoa2553",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HK_Korean_food_product_%E8%BE%B2%E5%BF%83%E9%9B%86%E5%9C%98_Nong_Shim_Shrimp_Snack_spicy_May-2013.JPG"
+    },
+    "홈런볼 초코맛": {
+      "t": "해태 홈런볼 초코 1.jpg",
+      "by": "신영균",
+      "lic": "CC BY-SA 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%ED%95%B4%ED%83%9C_%ED%99%88%EB%9F%B0%EB%B3%BC_%EC%B4%88%EC%BD%94_1.jpg"
+    },
+    "빈츠 카페모카맛": {
+      "t": "빈츠 카페모카.jpg",
+      "by": "별찌",
+      "lic": "CC BY 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%EB%B9%88%EC%B8%A0_%EC%B9%B4%ED%8E%98%EB%AA%A8%EC%B9%B4.jpg"
+    },
+    "포테이토칩 육개장맛": {
+      "t": "농심 포테이토칩 육개장맛.jpg",
+      "by": "몽상가",
+      "lic": "CC BY 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%EB%86%8D%EC%8B%AC_%ED%8F%AC%ED%85%8C%EC%9D%B4%ED%86%A0%EC%B9%A9_%EC%9C%A1%EA%B0%9C%EC%9E%A5%EB%A7%9B.jpg"
+    },
+    "꼬북칩 콘스프맛": {
+      "t": "Kkobuk Chip 20201126 001.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kkobuk_Chip_20201126_001.jpg"
+    },
+    "죠리퐁": {
+      "t": "Jollypong 20201213 001.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jollypong_20201213_001.jpg"
+    },
+    "허니버터칩 프로마쥬블랑맛": {
+      "t": "해태제과 허니버터칩 프로마쥬블랑 1.jpg",
+      "by": "Do Review Young",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC_%ED%97%88%EB%8B%88%EB%B2%84%ED%84%B0%EC%B9%A9_%ED%94%84%EB%A1%9C%EB%A7%88%EC%A5%AC%EB%B8%94%EB%9E%91_1.jpg"
+    },
+    "허니버터칩 체리블라썸맛": {
+      "t": "해태제과 허니버터칩 체리 블라썸 1.jpg",
+      "by": "살아가며 배워가며",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC_%ED%97%88%EB%8B%88%EB%B2%84%ED%84%B0%EC%B9%A9_%EC%B2%B4%EB%A6%AC_%EB%B8%94%EB%9D%BC%EC%8D%B8_1.jpg"
+    },
+    "벌집핏자": {
+      "t": "벌집핏자 사진.jpg",
+      "by": "Ann",
+      "lic": "CC BY-SA 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%EB%B2%8C%EC%A7%91%ED%95%8F%EC%9E%90_%EC%82%AC%EC%A7%84.jpg"
+    },
+    "꽃게랑 불짬뽕맛": {
+      "t": "꽃게랑 불짬뽕.jpg",
+      "by": "올리뷰",
+      "lic": "CC BY-SA 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%EA%BD%83%EA%B2%8C%EB%9E%91_%EB%B6%88%EC%A7%AC%EB%BD%95.jpg"
+    },
+    "꾀돌이": {
+      "t": "Kkoedori.jpg",
+      "by": "Toobigtokale",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kkoedori.jpg"
+    },
+    "뻥이요 카라멜맛": {
+      "t": "헤이루 뻥이요 카라멜 1.jpg",
+      "by": "박둘리",
+      "lic": "CC BY-SA 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%ED%97%A4%EC%9D%B4%EB%A3%A8_%EB%BB%A5%EC%9D%B4%EC%9A%94_%EC%B9%B4%EB%9D%BC%EB%A9%9C_1.jpg"
+    },
+    "고구마깡": {
+      "t": "Sweet Potato Snack 20201201 001.jpg",
+      "by": "Mobius6",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Snack_20201201_001.jpg"
+    },
+    "옥수수깡": {
+      "t": "옥수수깡 1.jpg",
+      "by": "안나주",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%EC%98%A5%EC%88%98%EC%88%98%EA%B9%A1_1.jpg"
+    },
+    "오레오 골든맛": {
+      "t": "Golden Oreo cookie, Winschoten (2021) 01.jpg",
+      "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單)",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Golden_Oreo_cookie%2C_Winschoten_%282021%29_01.jpg"
+    },
+    "작은별 딸기스낵": {
+      "t": "헤이루 작은별딸기스낵 1.jpg",
+      "by": "박둘리",
+      "lic": "CC BY-SA 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:%ED%97%A4%EC%9D%B4%EB%A3%A8_%EC%9E%91%EC%9D%80%EB%B3%84%EB%94%B8%EA%B8%B0%EC%8A%A4%EB%82%B5_1.jpg"
+    },
+    "초코파이 바나나맛": {
+      "t": "Choco Pie Banana.jpg",
+      "by": "린눈라단",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Choco_Pie_Banana.jpg"
+    }
+  },
+  "soccer": {
+    "리오넬 메시": {
+      "t": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+    },
+    "크리스티아누 호날두": {
+      "t": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg"
+    },
+    "펠레": {
+      "t": "Pele con brasil (cropped).jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_%28cropped%29.jpg"
+    },
+    "호나우두": {
+      "t": "12.12.2025 – Cerimônia de lançamento do SBT News - 54980664160 (cropped2).jpg",
+      "by": "Lula Oficial",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg"
+    },
+    "손흥민": {
+      "t": "Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg"
+    },
+    "호나우지뉴": {
+      "t": "2019 - Press conferences - Day 1 ENX 6950 (49019873887) (cropped).jpg",
+      "by": "Web Summit",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg"
+    },
+    "네이마르": {
+      "t": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
+    },
+    "라민 야말": {
+      "t": "Lamine Yamal France v Spain 7.24.26-142.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-142.jpg"
+    },
+    "킬리안 음바페": {
+      "t": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg"
+    },
+    "티에리 앙리": {
+      "t": "Thierry Henry (51649035951) (cropped).jpg",
+      "by": "Web Summit",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_%2851649035951%29_%28cropped%29.jpg"
+    },
+    "해리 케인": {
+      "t": "Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg"
+    },
+    "카카": {
+      "t": "Kaká visited Stadium St. Petersburg.jpg",
+      "by": "Евгений Асмолов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kak%C3%A1_visited_Stadium_St._Petersburg.jpg"
+    },
+    "엘링 홀란": {
+      "t": "Erling Braut Haaland Norway.jpg",
+      "by": "Jahrenvisuals",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg"
+    },
+    "요한 크루이프": {
+      "t": "Johan Cruijff (1974).jpg",
+      "by": "Rob Mieremet / Anefo",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_%281974%29.jpg"
+    },
+    "레반도프스키": {
+      "t": "Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg"
+    },
+    "우레이": {
+      "t": "Wu Lei 20191101 (cropped).jpg",
+      "by": "El Loko Foto",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wu_Lei_20191101_%28cropped%29.jpg"
+    },
+    "즐라탄 이브라히모비치": {
+      "t": "Zlatan Ibrahimović nyc.jpg",
+      "by": "Colleen Sturtevant",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg"
+    },
+    "차범근": {
+      "t": "Cha Bum Kun.jpg",
+      "by": "Nationaal Archief / ANEFO",
+      "lic": "CC BY-SA 3.0 NL",
+      "url": "https://commons.wikimedia.org/wiki/File:Cha_Bum_Kun.jpg"
+    },
+    "안정환": {
+      "t": "Ahn Jung-hwan in November 2021.png",
+      "by": "안정환 19",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahn_Jung-hwan_in_November_2021.png"
+    },
+    "디디에 드록바": {
+      "t": "Didier Drogba (2019) (cropped2).jpg",
+      "by": "Y.Leclercq©",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_%282019%29_%28cropped2%29.jpg"
+    },
+    "웨인 루니": {
+      "t": "Wayne Rooney (50121495731) (cropped).jpg",
+      "by": "All-Pro Reels from District of Columbia, USA",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg"
+    },
+    "게르트 뮐러": {
+      "t": "Gerd Müller c1973 (cropped).jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_%28cropped%29.jpg"
+    },
+    "페렌츠 푸스카스": {
+      "t": "Ferenc Puskas en 1965.jpg",
+      "by": "Panini",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferenc_Puskas_en_1965.jpg"
+    },
+    "카림 벤제마": {
+      "t": "Karim Benzema vs. FC Schalke 04 (16647992937).jpg",
+      "by": "Chris Deahr",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_vs._FC_Schalke_04_%2816647992937%29.jpg"
+    },
+    "에덴 아자르": {
+      "t": "Eden Hazard at Baku before 2019 UEFA Europe League Final.jpg",
+      "by": "Amir Hosseini",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Baku_before_2019_UEFA_Europe_League_Final.jpg"
+    },
+    "황희찬": {
+      "t": "240622 황희찬 풋볼 페스티벌.jpg",
+      "by": "Explicit",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:240622_%ED%99%A9%ED%9D%AC%EC%B0%AC_%ED%92%8B%EB%B3%BC_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg"
+    },
+    "에우제비우": {
+      "t": "Eusebio en 1973.jpg",
+      "by": "Panini",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Eusebio_en_1973.jpg"
+    },
+    "루이스 수아레스": {
+      "t": "Luis Suárez 2026 (cropped).jpg",
+      "by": "The White House",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_2026_%28cropped%29.jpg"
+    },
+    "이동국": {
+      "t": "이동국 2020년.jpg",
+      "by": "GOAL TV",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EB%8F%99%EA%B5%AD_2020%EB%85%84.jpg"
+    },
+    "우스만 뎀벨레": {
+      "t": "Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Senegal_16_June_2026-341_%28cropped%29.jpg"
+    },
+    "마르코 반 바스텐": {
+      "t": "Marco van Basten (2) (cropped).jpg",
+      "by": "Paul Blank",
+      "lic": "CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Marco_van_Basten_%282%29_%28cropped%29.jpg"
+    },
+    "박주영": {
+      "t": "FC서울 2016 K리그 우승! 황선홍감독 박주영, 다카하기 인터뷰 0.51 minutes Scene.jpg",
+      "by": "Official Youtube account of KBS 뷰(KBS View)",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FC%EC%84%9C%EC%9A%B8_2016_K%EB%A6%AC%EA%B7%B8_%EC%9A%B0%EC%8A%B9%21_%ED%99%A9%EC%84%A0%ED%99%8D%EA%B0%90%EB%8F%85_%EB%B0%95%EC%A3%BC%EC%98%81%2C_%EB%8B%A4%EC%B9%B4%ED%95%98%EA%B8%B0_%EC%9D%B8%ED%84%B0%EB%B7%B0_0.51_minutes_Scene.jpg"
+    },
+    "가레스 베일": {
+      "t": "2022 FIFA World Cup United States 1–1 Wales - (32) (cropped).jpg",
+      "by": "حسین ظهروند",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2832%29_%28cropped%29.jpg"
+    },
+    "앙투안 그리즈만": {
+      "t": "FRA-ARG (10) (cropped).jpg",
+      "by": "Антон Зайцев",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FRA-ARG_%2810%29_%28cropped%29.jpg"
+    },
+    "모하메드 살라": {
+      "t": "Mohamed Salah Argentina v Egypt 7 July 2026-163 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg"
+    },
+    "사무엘 에투": {
+      "t": "Sammuel Eto'o Fils 02.jpg",
+      "by": "BACHELOR45",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sammuel_Eto%27o_Fils_02.jpg"
+    },
+    "조지 베스트": {
+      "t": "George best 1976.jpg",
+      "by": "Nationaal Archief / ANEFO",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:George_best_1976.jpg"
+    },
+    "페르난도 토레스": {
+      "t": "Fernando Torres 2017.jpg",
+      "by": "cristina cifuentes",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fernando_Torres_2017.jpg"
+    },
+    "라울": {
+      "t": "25th Laureus World Sports Awards - Raúl - 240422 132916-2 (cropped).jpg",
+      "by": "Barcex",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Ra%C3%BAl_-_240422_132916-2_%28cropped%29.jpg"
+    },
+    "안드리 셰브첸코": {
+      "t": "Andriy Shevchenko Volia Space 03 (cropped).png",
+      "by": "Міністерство молоді та спорту України",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Andriy_Shevchenko_Volia_Space_03_%28cropped%29.png"
+    },
+    "토마스 뮐러": {
+      "t": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 19.jpg",
+      "by": "Werner100359",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_19.jpg"
+    },
+    "세르히오 아구에로": {
+      "t": "Agüero in 2018.jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ag%C3%BCero_in_2018.jpg"
+    },
+    "아르연 로벤": {
+      "t": "2019147183036 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0196 - B70I8495 (cropped).jpg",
+      "by": "Sven Mandel",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2019147183036_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0196_-_B70I8495_%28cropped%29.jpg"
+    },
+    "데니스 베르캄프": {
+      "t": "Dennis Bergkamp 2014 (cropped).jpg",
+      "by": "Kieran Clarke",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_2014_%28cropped%29.jpg"
+    },
+    "필리포 인자기": {
+      "t": "Filippo Inzaghi 2011.jpg",
+      "by": "Delfort",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Filippo_Inzaghi_2011.jpg"
+    },
+    "제이미 바디": {
+      "t": "Jamie Vardy 2018 (cropped).jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_2018_%28cropped%29.jpg"
+    },
+    "마이클 오웬": {
+      "t": "Michael Owen.jpg",
+      "by": "David Seow",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Michael_Owen.jpg"
+    },
+    "에릭 칸토나": {
+      "t": "Eric Cantona Cannes 2009.jpg",
+      "by": "Georges Biard",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eric_Cantona_Cannes_2009.jpg"
+    },
+    "비니시우스 주니오르": {
+      "t": "Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg"
+    },
+    "로베르토 바조": {
+      "t": "روبرتو باجو (cropped).jpg",
+      "by": "AbolfaZl0990",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D8%B1%D9%88%D8%A8%D8%B1%D8%AA%D9%88_%D8%A8%D8%A7%D8%AC%D9%88_%28cropped%29.jpg"
+    },
+    "라우타로 마르티네스": {
+      "t": "Lautaro Martinez Argentina v Spain 19 July 2026-049 (cropped).jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg"
+    },
+    "위르겐 클린스만": {
+      "t": "Jürgen Klinsmann 14021113000678638425063004371092 64131.jpg",
+      "by": "M. Sadegh Nikgostar",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klinsmann_14021113000678638425063004371092_64131.jpg"
+    },
+    "조지 웨아": {
+      "t": "Clar Weah, George Weah, Joe Biden, Jill Biden (cropped).jpg",
+      "by": "미국 국무부(U.S. Department of State)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Clar_Weah%2C_George_Weah%2C_Joe_Biden%2C_Jill_Biden_%28cropped%29.jpg"
+    },
+    "루이스 나니": {
+      "t": "New Zealand-Portugal Nani.jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_Nani.jpg"
+    },
+    "다비드 비야": {
+      "t": "Spain-Tahiti, Confederations Cup 2013 (02) (Villa crop).jpg",
+      "by": "Tânia Rêgo/ABr",
+      "lic": "CC BY 3.0 BR",
+      "url": "https://commons.wikimedia.org/wiki/File:Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg"
+    },
+    "알렉산드로 델피에로": {
+      "t": "25th Laureus World Sports Awards - Alessandro Del Piero - 240421 155220 (cropped) (cropped).jpg",
+      "by": "Barcex",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Alessandro_Del_Piero_-_240421_155220_%28cropped%29_%28cropped%29.jpg"
+    },
+    "피터 크라우치": {
+      "t": "Chelsea 3 Stoke 0 (13677350585) - Peter Crouch (cropped).jpg",
+      "by": "/",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_3_Stoke_0_%2813677350585%29_-_Peter_Crouch_%28cropped%29.jpg"
+    },
+    "마리오 발로텔리": {
+      "t": "Mario-Balotelli-Al-Ittifaq-2026.jpg",
+      "by": "Amirhosseinnakhaeii",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mario-Balotelli-Al-Ittifaq-2026.jpg"
+    },
+    "앨런 시어러": {
+      "t": "Alan Shearer 2008.jpg",
+      "by": "Originally carltonreid; retouched by DFS454",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alan_Shearer_2008.jpg"
+    },
+    "로빈 반 페르시": {
+      "t": "Loco-Fener (10).jpg",
+      "by": "Елена Рыбакова",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Loco-Fener_%2810%29.jpg"
+    },
+    "사디오 마네": {
+      "t": "Sadio Mane France v Senegal 16 June 2026-450.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg"
+    },
+    "앙헬 디마리아": {
+      "t": "NIG-ARG (5).jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NIG-ARG_%285%29.jpg"
+    },
+    "흐비차 크바라츠헬리아": {
+      "t": "Khvicha Kvaratskhelia 2019.jpg",
+      "by": "Анна Нэсси",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Khvicha_Kvaratskhelia_2019.jpg"
+    },
+    "다니엘 스터리지": {
+      "t": "LFC Parade 2019 01 Daniel Sturridge.jpg",
+      "by": "Eric The Fish from UK",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01_Daniel_Sturridge.jpg"
+    },
+    "프랑크 리베리": {
+      "t": "Franck Ribery 2019 (cropped).jpg",
+      "by": "Sven Mandel",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Franck_Ribery_2019_%28cropped%29.jpg"
+    },
+    "호마리우": {
+      "t": "Senadores da 57ª Legislatura (52689451805) (cropped - 3x4).jpg",
+      "by": "Agência Senado from Brasilia, Brazil",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_%2852689451805%29_%28cropped_-_3x4%29.jpg"
+    },
+    "페드로": {
+      "t": "Barça - Napoli - 20140806 - Pedro Rodriguez (cropped).jpg",
+      "by": "Clément Bucco-Lechat",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bar%C3%A7a_-_Napoli_-_20140806_-_Pedro_Rodriguez_%28cropped%29.jpg"
+    },
+    "부트라게뇨": {
+      "t": "25th Laureus World Sports Awards - Red Carpet - Emilio Butragueño - 240422 191751-2 (cropped).jpg",
+      "by": "Barcex",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Emilio_Butrague%C3%B1o_-_240422_191751-2_%28cropped%29.jpg"
+    },
+    "올리비에 지루": {
+      "t": "Olivier Giroud December 2024.png",
+      "by": "MHSC TV - Montpellier Hérault Sport Club",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Olivier_Giroud_December_2024.png"
+    },
+    "페르난도 모리엔테스": {
+      "t": "Fernando Morientes - 53822470816.jpg",
+      "by": "Chin Yu Chu",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fernando_Morientes_-_53822470816.jpg"
+    },
+    "에르난 크레스포": {
+      "t": "Chelsea Legends 1 Inter Forever 4 (27457022797).jpg",
+      "by": "@cfcunofficial (Chelsea Debs) London from London, UK",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg"
+    },
+    "파울로 디발라": {
+      "t": "Матч «Динамо» - «Ювентус» 0-2. 20 октября 2020 года — 1153905 (cropped).jpg",
+      "by": "Olga Shcherbytska (편집: Danyele)",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_%28cropped%29.jpg"
+    },
+    "마리오 고메스": {
+      "t": "Mario gomez.jpg",
+      "by": "Jeollo von VfB-exklusiv.de",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mario_gomez.jpg"
+    },
+    "에딘손 카바니": {
+      "t": "PALMEIRAS X BOCA JUNIORS - COPA LIBERTADORES 2023 - 53286889335 (cropped 2).jpg",
+      "by": "soccerdigital",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_%28cropped_2%29.jpg"
+    },
+    "앤디 콜": {
+      "t": "Andy Cole in 2014.jpg",
+      "by": "Norio NAKAYAMA from saitama, japan",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Andy_Cole_in_2014.jpg"
+    },
+    "마르코 로이스": {
+      "t": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–126.jpg",
+      "by": "Sandro Halank, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93126.jpg"
+    },
+    "디에고 포를란": {
+      "t": "U10 Diego Forlán 7524.jpg",
+      "by": "Ailura",
+      "lic": "CC BY-SA 3.0 AT",
+      "url": "https://commons.wikimedia.org/wiki/File:U10_Diego_Forl%C3%A1n_7524.jpg"
+    },
+    "가브리엘 바티스투타": {
+      "t": "Omar Batistuta (2).jpg",
+      "by": "Roberto Vicario",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Omar_Batistuta_%282%29.jpg"
+    },
+    "미로슬라프 클로제": {
+      "t": "2016209185719 2016-07-27 Champions for Charity - Sven - 1D X - 0149 - DV3P4742 mod.jpg",
+      "by": "Sven Mandel",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg"
+    },
+    "로멜로 루카쿠": {
+      "t": "Romelu Lukaku Belgium v USA 6 July 2026-038.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg"
+    },
+    "아드리아누": {
+      "t": "Adriano 2009 (cropped).jpg",
+      "by": "José Cruz/A Br",
+      "lic": "CC BY 3.0 BR",
+      "url": "https://commons.wikimedia.org/wiki/File:Adriano_2009_%28cropped%29.jpg"
+    },
+    "장 피에르 파팽": {
+      "t": "PapinJP1997 (cropped).jpg",
+      "by": "Leo Medvedev/Лев Леонидович Медведев",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:PapinJP1997_%28cropped%29.jpg"
+    },
+    "잔루카 비알리": {
+      "t": "Gianluca Vialli.jpg",
+      "by": "RISE",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gianluca_Vialli.jpg"
+    },
+    "이안 라이트": {
+      "t": "Ian Wright at SXSW London June 2025 (cropped).jpg",
+      "by": "Duk3L1xon",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ian_Wright_at_SXSW_London_June_2025_%28cropped%29.jpg"
+    },
+    "카를로스 테베즈": {
+      "t": "Carlos Tevez with Argentina November 2014 (cropped).jpg",
+      "by": "Egghead06",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg"
+    },
+    "마리오 만주키치": {
+      "t": "Mario Mandžukić in 2018.jpg",
+      "by": "Антон Зайцев",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mario_Mand%C5%BEuki%C4%87_in_2018.jpg"
+    },
+    "오바메양": {
+      "t": "1 Pierre-Emerick Aubameyang (cropped).jpg",
+      "by": "Chensiyuan",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1_Pierre-Emerick_Aubameyang_%28cropped%29.jpg"
+    },
+    "헨릭 라르손": {
+      "t": "Henrik Larsson in Jan 2014.jpg",
+      "by": "Frankie Fouganthin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Henrik_Larsson_in_Jan_2014.jpg"
+    },
+    "얀 콜러": {
+      "t": "Jan Koller 2019.jpg",
+      "by": "David Sedlecký",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Koller_2019.jpg"
+    },
+    "반니스텔로이": {
+      "t": "Ruud van Nistelrooy 2017.jpg",
+      "by": "Ardfern",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ruud_van_Nistelrooy_2017.jpg"
+    },
+    "우고 산체스": {
+      "t": "Huguito.jpg",
+      "by": "Wikilast",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Huguito.jpg"
+    },
+    "다비드 트레제게": {
+      "t": "David Trezeguet became Save the Dream Ambassador, 2017 (cropped).jpg",
+      "by": "Save the Dream from Doha, Qatar",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:David_Trezeguet_became_Save_the_Dream_Ambassador%2C_2017_%28cropped%29.jpg"
+    },
+    "디에고 코스타": {
+      "t": "Iran and Spain match at the FIFA World Cup 23.jpg",
+      "by": "Mahdi Zare/Fars News Agency",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg"
+    },
+    "게리 리네커": {
+      "t": "Prime Minister Keir Starmer hosts St George's Day Reception (54470857860) (cropped).jpg",
+      "by": "Lauren Hurley / No 10 Downing Street",
+      "lic": "저작자 표시(Attribution)",
+      "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_hosts_St_George%27s_Day_Reception_%2854470857860%29_%28cropped%29.jpg"
+    },
+    "디미타르 베르바토프": {
+      "t": "Dimitar Berbatov - 53689576017.jpg",
+      "by": "Chin Yu Chu",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dimitar_Berbatov_-_53689576017.jpg"
+    },
+    "올레 군나르 솔샤르": {
+      "t": "Ole Gunnar Solskjaer Trondheim2011-1 crop.jpg",
+      "by": "Tor Atle Kleven",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ole_Gunnar_Solskjaer_Trondheim2011-1_crop.jpg"
+    },
+    "다보르 슈케르": {
+      "t": "Football against poverty 2014 - Davor Šuker (cropped).jpg",
+      "by": "Ludovic Péron",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Davor_%C5%A0uker_%28cropped%29.jpg"
+    },
+    "스토이치코프": {
+      "t": "Stoichkov in 2016.jpg",
+      "by": "Biser Todorov",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stoichkov_in_2016.jpg"
+    },
+    "에딘 제코": {
+      "t": "20150331 2026 AUT BIH 2177 Edin Džeko (cropped).jpg",
+      "by": "Ailura",
+      "lic": "CC BY-SA 3.0 AT",
+      "url": "https://commons.wikimedia.org/wiki/File:20150331_2026_AUT_BIH_2177_Edin_D%C5%BEeko_%28cropped%29.jpg"
+    },
+    "로비 킨": {
+      "t": "2013 Robbie Keane (cropped).jpg",
+      "by": "Michael Kranewitter",
+      "lic": "CC BY-SA 3.0 AT",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Robbie_Keane_%28cropped%29.jpg"
+    },
+    "곤살로 이과인": {
+      "t": "NIG-ARG (22).jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NIG-ARG_%2822%29.jpg"
+    },
+    "임모빌레": {
+      "t": "Ciro Immobile 20240803 (cropped).jpg",
+      "by": "Beşiktaş JK (Flickr)",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ciro_Immobile_20240803_%28cropped%29.jpg"
+    },
+    "클라스얀 훈텔라르": {
+      "t": "Klaas-Jan Huntelaar in 2015 (crop).png",
+      "by": "Der Auslöser",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Klaas-Jan_Huntelaar_in_2015_%28crop%29.png"
+    },
+    "클라위베르트": {
+      "t": "Patrick Kluivert at Web Summit 2024 (cropped 2).jpg",
+      "by": "Web Summit",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Patrick_Kluivert_at_Web_Summit_2024_%28cropped_2%29.jpg"
+    },
+    "파울로 로시": {
+      "t": "Paolo Rossi Vicenza.jpg",
+      "by": "Snake90 (it.wikipedia 업로더)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Paolo_Rossi_Vicenza.jpg"
+    },
+    "치차리토": {
+      "t": "Javier Hernández Paley Center Fox Sports Soccer-12.jpg",
+      "by": "Bryan Berlin",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Javier_Hern%C3%A1ndez_Paley_Center_Fox_Sports_Soccer-12.jpg"
+    },
+    "라힘 스털링": {
+      "t": "Raheem Sterling 2018.jpg",
+      "by": "Антон Зайцев",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Raheem_Sterling_2018.jpg"
+    },
+    "빅터 오시멘": {
+      "t": "Victor-osimhen-nigeria-2024-3-4.jpg",
+      "by": "Fédération Guinéenne Football",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Victor-osimhen-nigeria-2024-3-4.jpg"
+    },
+    "아데바요르": {
+      "t": "Emmanuel Adebayor - Lech - Manchester 026.jpg",
+      "by": "Roger Gorączniak",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Adebayor_-_Lech_-_Manchester_026.jpg"
+    },
+    "알렉시스 산체스": {
+      "t": "Alexis Sánchez 2017.jpg",
+      "by": "Кирилл Венедиктов",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexis_S%C3%A1nchez_2017.jpg"
+    },
+    "디에고 밀리토": {
+      "t": "Diego Milito (22677058983) (cropped).jpg",
+      "by": "Prensa TV Pública from Buenos Aires, Argentina",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Diego_Milito_%2822677058983%29_%28cropped%29.jpg"
+    },
+    "호비뉴": {
+      "t": "Robinho061115-2 (cropped 2).jpg",
+      "by": "Reto Stauffer, www.hopp-schwiiz.ch",
+      "lic": "CC BY-SA 2.0 DE",
+      "url": "https://commons.wikimedia.org/wiki/File:Robinho061115-2_%28cropped_2%29.jpg"
+    },
+    "호베르투 피르미누": {
+      "t": "20180610 FIFA Friendly Match Austria vs. Brazil Roberto Firmino 850 1557.jpg",
+      "by": "Granada",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg"
+    },
+    "알바로 모라타": {
+      "t": "Álvaro Morata in 2025.jpg",
+      "by": "Biso",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Morata_in_2025.jpg"
+    },
+    "라다멜 팔카오": {
+      "t": "Radamel Falcao García en Millonarios.jpg",
+      "by": "Futbolero",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Radamel_Falcao_Garc%C3%ADa_en_Millonarios.jpg"
+    },
+    "올리버 비어호프": {
+      "t": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6868 LR10 by Stepro.jpg",
+      "by": "Steffen Prößdorf",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6868_LR10_by_Stepro.jpg"
+    },
+    "테디 셰링엄": {
+      "t": "Teddy Sheringham - 53492983124 (original).jpg",
+      "by": "Chin Yu Chu",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_-_53492983124_%28original%29.jpg"
+    },
+    "루카 토니": {
+      "t": "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 33 (Luca Toni).jpg",
+      "by": "Kirill Venediktov",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_33_%28Luca_Toni%29.jpg"
+    },
+    "저메인 데포": {
+      "t": "Jermain-Defoe (cropped).jpg",
+      "by": "Paulblank",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jermain-Defoe_%28cropped%29.jpg"
+    },
+    "마우로 이카르디": {
+      "t": "Mauro Icardi en 2025.jpg",
+      "by": "Telefe",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mauro_Icardi_en_2025.jpg"
+    },
+    "파울레타": {
+      "t": "Pedro Pauleta 2012.jpg",
+      "by": "Christophe95",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pedro_Pauleta_2012.jpg"
+    },
+    "니콜라스 아넬카": {
+      "t": "Nicolas Anelka 4720.jpg",
+      "by": "Amarhgil",
+      "lic": "저작자 표시(Attribution)",
+      "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Anelka_4720.jpg"
+    },
+    "시오 월콧": {
+      "t": "Theo Walcott happy with his goal! 1 (16501335572) (cropped).jpg",
+      "by": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_Walcott_happy_with_his_goal%21_1_%2816501335572%29_%28cropped%29.jpg"
+    },
+    "크리스티안 비에리": {
+      "t": "Christian Vieri (cropped).jpg",
+      "by": "Roberto Vicario",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Christian_Vieri_%28cropped%29.jpg"
+    },
+    "루카스 포돌스키": {
+      "t": "Lukas Podolski 2023.jpg",
+      "by": "Jacek Stanislawek",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_2023.jpg"
+    },
+    "티모 베르너": {
+      "t": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3684 by Stepro.jpg",
+      "by": "Steffen Prößdorf",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3684_by_Stepro.jpg"
+    },
+    "오카자키 신지": {
+      "t": "Shinji Okazaki Japan 2018.jpg",
+      "by": "Endoyatto",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Shinji_Okazaki_Japan_2018.jpg"
+    },
+    "히바우두": {
+      "t": "Rivaldo bunyodkor 2010.jpg",
+      "by": "Nursultan12",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rivaldo_bunyodkor_2010.jpg"
+    }
+  },
+  "samgukLoL": {
+    "내 계정 빌려가서 7일 정지시켜 놓는 유비": {
+      "t": "Liu Bei Tang.jpg",
+      "by": "Yan Liben (閻立本)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Liu_Bei_Tang.jpg"
+    },
+    "논타겟 스킬 못맞추면 친구고 뭐고 손찌검하는 종회": {
+      "t": "Zhong Hui Qing portrait.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Zhong_Hui_Qing_portrait.jpg"
+    },
+    "분위기 좋게 내전중인데 뒤늦게 껴서 혼자 분위기 창내는 조비": {
+      "t": "Cao Pi Tang.jpg",
+      "by": "Yan Li-pen",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Cao_Pi_Tang.jpg"
+    },
+    "꼴받으면 자기편 어디있다고 전챗으로 실시간 브리핑하는 장송": {
+      "t": "張松 (cropped).jpg",
+      "by": "청나라 1644년 간행본 삽화 (Wei jing tang)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E6%9D%BE_%28cropped%29.jpg"
+    },
+    "게임하다가 서운했던거 담아뒀다가 몇년 뒤에 꼽주는 법정": {
+      "t": "FaZheng.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:FaZheng.jpg"
+    },
+    "딸피를 치는건 원딜의 도리가 아니라며 살려보내는 황충": {
+      "t": "Huang Zhong Portrait.jpg",
+      "by": "|Permission=",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Huang_Zhong_Portrait.jpg"
+    },
+    "디코로 파티원 구해서 겜중에 여자꼬실 생각만 하는 조조": {
+      "t": "Cao Cao scth.jpg",
+      "by": "Wang Qi",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Cao_Cao_scth.jpg"
+    },
+    "템살때마다 3분씩 고민하는 원소": {
+      "t": "Yuan Shao Portrait.jpg",
+      "by": "Plastictv (en.wikipedia 업로더)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Yuan_Shao_Portrait.jpg"
+    },
+    "게임 안풀리면 pc방 옮기자는 동탁": {
+      "t": "Dong Zhuo Qing Dynasty Illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Zhuo_Qing_Dynasty_Illustration.jpg"
+    },
+    "키보드만 사용하는 예형": {
+      "t": "Mi Heng Qing portait.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Mi_Heng_Qing_portait.jpg"
+    },
+    "뭐하는지 모르겠는 서폿 간옹": {
+      "t": "Jian Yong 2016 Han Zhao Lie Miao.jpg",
+      "by": "Morio",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jian_Yong_2016_Han_Zhao_Lie_Miao.jpg"
+    },
+    "디코로 여왕벌 놀이하는 초선": {
+      "t": "Diaochan Qing Dynasty Illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Diaochan_Qing_Dynasty_Illustration.jpg"
+    },
+    "7초마다 카톡하는 조식": {
+      "t": "CaoZhiPortrait.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:CaoZhiPortrait.jpg"
+    },
+    "수명 늘린다고 선존야 맞추고 기도메타 들어가는 제갈량": {
+      "t": "明人绘 《诸葛亮像》（南薰殿本）.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E7%BB%98_%E3%80%8A%E8%AF%B8%E8%91%9B%E4%BA%AE%E5%83%8F%E3%80%8B%EF%BC%88%E5%8D%97%E8%96%B0%E6%AE%BF%E6%9C%AC%EF%BC%89.jpg"
+    },
+    "우리편이 이니시 걸면 적의 함정이라며 혼자 포탈 타는 사마의": {
+      "t": "Sancaituhuisimayi1.png",
+      "by": "Wang Qi",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Sancaituhuisimayi1.png"
+    },
+    "백성의 곡식을 밟을수 없다며 부쉬 들어가기 거부하는 유우": {
+      "t": "刘虞.png",
+      "by": "刘锡永 等",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E8%99%9E.png"
+    },
+    "패배해도 항상 즐거운 즐겜러 유선": {
+      "t": "Liushan.png",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Liushan.png"
+    },
+    "엄크 터지면 탈주하는 서서": {
+      "t": "XuShu.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:XuShu.jpg"
+    },
+    "원딜 캐리각 보이면 힐 안주는 혜지 원술": {
+      "t": "Yuan Shu Qing portrait.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Yuan_Shu_Qing_portrait.jpg"
+    },
+    "혼자 꼬라박아놓고 내가 갱호응 못한다고 몰아가는 제갈각": {
+      "t": "Zhuge Ke Qing illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Zhuge_Ke_Qing_illustration.jpg"
+    },
+    "W선마하고 귤만먹는 갱플 육적": {
+      "t": "Shanxi Museum - Lu Ji hiding oranges for his parents.JPG",
+      "by": "Underbar dk",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Shanxi_Museum_-_Lu_Ji_hiding_oranges_for_his_parents.JPG"
+    },
+    "시비 붙었는데 알고보니 나빼고 4인큐 이각": {
+      "t": "李傕.png",
+      "by": "刘锡永 等",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%82%95.png"
+    },
+    "이길때까지 잠 안재우는 맹획": {
+      "t": "MengHuo.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:MengHuo.jpg"
+    },
+    "pc방에서 바닥에 침뱉고 욕하는 곽가": {
+      "t": "AdviserGuoJia.png",
+      "by": "《图像三国志》",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:AdviserGuoJia.png"
+    },
+    "쉔궁 써준다고 싸우라더니 통수치고 그걸 왜싸우냐며 나를 역적 만들어 버리는 가충": {
+      "t": "晉賈充肖像.png",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%99%89%E8%B3%88%E5%85%85%E8%82%96%E5%83%8F.png"
+    },
+    "억제기에서 안나가는 공손찬": {
+      "t": "Gongsun Zan Qing illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Gongsun_Zan_Qing_illustration.jpg"
+    },
+    "자기 티어는 원래 여기가 아니라는 자칭 천상계 공손연": {
+      "t": "公孙渊.png",
+      "by": "刘锡永 等",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E5%AD%99%E6%B8%8A.png"
+    },
+    "탐켄치 트롤 원담": {
+      "t": "袁谭.png",
+      "by": "刘锡永 等",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E8%B0%AD.png"
+    },
+    "아무도 인정 안하는데 매판 자기 캐리라며 ##ㅊㅇ 도배하는 양의": {
+      "t": "Yang Yi 2016 Temple of Marquis Wu (Wuzhang Plains).jpg",
+      "by": "Morio",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Yang_Yi_2016_Temple_of_Marquis_Wu_%28Wuzhang_Plains%29.jpg"
+    },
+    "왜 우리편이 질 수 밖에 없는지 주절주절 설명하는 장소": {
+      "t": "ZhangZhao.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:ZhangZhao.jpg"
+    },
+    "같이 겜할때마다 여친 불러서 봇듀오 가는 여포": {
+      "t": "Lü Bu Portrait.jpg",
+      "by": "|Permission=",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:L%C3%BC_Bu_Portrait.jpg"
+    },
+    "기껏 시팅해줬더니 날 억까하는 헌제": {
+      "t": "Emperor Xian Qing illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Emperor_Xian_Qing_illustration.jpg"
+    },
+    "내돈으로 내스킨 산다는데 돈아깝다고 염병하는 순욱": {
+      "t": "Portrait of Xun Yu.jpg",
+      "by": "미상",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Yu.jpg"
+    },
+    "cs조금 건든거 가지고 내 라인 뺏어 먹으러 오는 여몽": {
+      "t": "Lu Meng.jpg",
+      "by": "不詳 (Unknown)",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Lu_Meng.jpg"
+    },
+    "R키 고장난 말파 하진": {
+      "t": "He Jin Qing illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:He_Jin_Qing_illustration.jpg"
+    },
+    "우리편 트롤 갈구다가 자기도 따라하는 제갈탄": {
+      "t": "Zhuge Dan Qing illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Zhuge_Dan_Qing_illustration.jpg"
+    },
+    "장기전되면 같은편끼리 싸움 붙이는 손권": {
+      "t": "Sun Quan Tang.jpg",
+      "by": "Yen Li-pen",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Sun_Quan_Tang.jpg"
+    },
+    "랭겜에서 똥챔들로 뉴메타 실험하는 장각": {
+      "t": "Zhang Jue Qing portrait.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Zhang_Jue_Qing_portrait.jpg"
+    },
+    "같은편이 못하면 갈궈서 탈주시키는 관우": {
+      "t": "Guanyu in Sancai Tuhui.png",
+      "by": "Wang Qi",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Guanyu_in_Sancai_Tuhui.png"
+    },
+    "캐리한다고 탑 달라더니 팀챗 차단박고 안 내려오는 유언": {
+      "t": "刘焉.png",
+      "by": "刘锡永 等",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E7%84%89.png"
+    },
+    "갱간다고 핑찍었더니 우물에서 시체로 발견되는 미부인": {
+      "t": "糜夫人.jpg",
+      "by": "繡像漢宋奇書",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%B3%9C%E5%A4%AB%E4%BA%BA.jpg"
+    },
+    "훈수충 전풍": {
+      "t": "Tian Feng Qing dynasty illustration.jpg",
+      "by": "Unknown author",
+      "lic": "퍼블릭 도메인",
+      "url": "https://commons.wikimedia.org/wiki/File:Tian_Feng_Qing_dynasty_illustration.jpg"
     }
   }
 };
