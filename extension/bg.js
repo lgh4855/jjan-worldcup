@@ -1,6 +1,6 @@
 // 짠! 월드컵 사진 집게 — 도우미 탭과 검색 탭 사이를 이어 줘요.
 const HELPER=/^(https:\/\/lgh4855\.github\.io\/jjan-worldcup\/helper\.html|http:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/helper\.html)/;
-const search=(engine,q)=>engine==='naver'?`https://search.naver.com/search.naver?where=image&query=${encodeURIComponent(q)}`:`https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}`;
+const search=(engine,q)=>`https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}`;
 const get=k=>chrome.storage.session.get(k).then(o=>o[k]);
 const set=o=>chrome.storage.session.set(o);
 
