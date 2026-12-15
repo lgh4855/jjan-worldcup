@@ -215,7 +215,8 @@ const PH_EXT=['jpg','png','webp','jpeg','JPG','PNG','JPEG'],PH={};
 const photoName=n=>String(n).replace(/[\\/:*?"<>|]/g,'').trim();
 const photoBase=(gid,n)=>`img/${encodeURIComponent(gid)}/${encodeURIComponent(photoName(n))}`;
 // 사진 목록(img/index.json)을 한 번만 받아서 찾아요. 목록이 없을 때만 확장자별로 하나씩 확인해요.
-let PIDX=null;const pidx=()=>PIDX||(PIDX=fetch('img/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null));
+// 주소에 시각을 붙여 늘 새 목록을 받아요 (예전 서비스 워커가 옛 목록을 저장해 두고 계속 돌려주던 문제 방지).
+let PIDX=null;const pidx=()=>PIDX||(PIDX=fetch('img/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null));
 function findPhoto(gid,n){
  const k=gid+'\n'+n;if(PH[k])return PH[k];
  return PH[k]=pidx().then(ix=>{
