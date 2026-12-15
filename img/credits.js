@@ -5964,6 +5964,18 @@ const CREDITS={
       "by": "린눈라단",
       "lic": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Choco_Pie_Banana.jpg"
+    },
+    "로투스": {
+      "t": "Lotus Biscoff Cookie.jpg",
+      "by": "CCLB 2023",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lotus_Biscoff_Cookie.jpg"
+    },
+    "오레오 피넛버터+초콜릿크림맛": {
+      "t": "Peanut butter and chocolate oreos, 2015-06-06.jpg",
+      "by": "Crisco 1492",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Peanut_butter_and_chocolate_oreos%2C_2015-06-06.jpg"
     }
   },
   "soccer": {
@@ -6988,6 +7000,200 @@ const CREDITS={
       "by": "Unknown author",
       "lic": "퍼블릭 도메인",
       "url": "https://commons.wikimedia.org/wiki/File:Tian_Feng_Qing_dynasty_illustration.jpg"
+    }
+  },
+  "kdrama": {
+    "태양의 후예 (2016)": {
+      "t": "\"태양의후예\" 드라맥스 ID영상 - 송중기&송혜교.jpg",
+      "by": "dramax iHQ",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%22%ED%83%9C%EC%96%91%EC%9D%98%ED%9B%84%EC%98%88%22_%EB%93%9C%EB%9D%BC%EB%A7%A5%EC%8A%A4_ID%EC%98%81%EC%83%81_-_%EC%86%A1%EC%A4%91%EA%B8%B0%26%EC%86%A1%ED%98%9C%EA%B5%90.jpg"
+    },
+    "달의 연인 - 보보경심 려 (2016)": {
+      "t": "\"Moon Lovers - Scarlet Heart Ryeo\" press conference, 24 August 2016 08.jpg",
+      "by": "Yoon Min-hoo",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%22Moon_Lovers_-_Scarlet_Heart_Ryeo%22_press_conference%2C_24_August_2016_08.jpg"
+    },
+    "눈물의 여왕 (2024)": {
+      "t": "Queen of Tears (20240307) main cast 01.jpg",
+      "by": "TV10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Queen_of_Tears_%2820240307%29_main_cast_01.jpg"
+    },
+    "낭만닥터 김사부 시리즈 (시즌1~3)": {
+      "t": "Lee Sung-kyung at Dr Romantic 3 premiere on 26042023 (4).png",
+      "by": "티비텐 TV10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lee_Sung-kyung_at_Dr_Romantic_3_premiere_on_26042023_%284%29.png"
+    },
+    "선재 업고 튀어 (2024)": {
+      "t": "Lovely Runner Behind The Scene.png",
+      "by": "Viu Indonesia",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lovely_Runner_Behind_The_Scene.png"
+    },
+    "더 글로리 (2022~2023)": {
+      "t": "Lim Ji-yeon at The Glory press conference on 201222 (1).png",
+      "by": "티비텐 TV10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lim_Ji-yeon_at_The_Glory_press_conference_on_201222_%281%29.png"
+    },
+    "21세기 대군부인 (2026)": {
+      "t": "20260406 Production presentation for the drama 'Perfect Crown'.png",
+      "by": "티비텐 TV10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20260406_Production_presentation_for_the_drama_%27Perfect_Crown%27.png"
+    },
+    "갯마을 차차차 (2021)": {
+      "t": "Hong Ban-jang Boat.jpg",
+      "by": "수매모리 sumemori",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hong_Ban-jang_Boat.jpg"
+    },
+    "SKY 캐슬 (2018~2019)": {
+      "t": "181122 'SKY캐슬'.png",
+      "by": "뉴스인스타",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:181122_%27SKY%EC%BA%90%EC%8A%AC%27.png"
+    },
+    "멋진 신세계 (2026)": {
+      "t": "20260507 Production presentation for the drama 'My Royal Nemesis'.png",
+      "by": "티비텐 TV10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20260507_Production_presentation_for_the_drama_%27My_Royal_Nemesis%27.png"
+    },
+    "미지의 서울 (2025)": {
+      "t": "Park Bo-young \"Our Unwritten Seoul\".png",
+      "by": "BH Entertainment",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Bo-young_%22Our_Unwritten_Seoul%22.png"
+    },
+    "100일의 거짓말 (2026)": {
+      "t": "Park Jinyoung at \"100 Days of Deception\" press conference, 29 September 2026.png",
+      "by": "BH Entertainment",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Jinyoung_at_%22100_Days_of_Deception%22_press_conference%2C_29_September_2026.png"
+    },
+    "연모 (2021)": {
+      "t": "Park Eunbin and Rowoon CNTV \"The King's Affection\" interview, October 2021 01.jpg",
+      "by": "CNTV",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Eunbin_and_Rowoon_CNTV_%22The_King%27s_Affection%22_interview%2C_October_2021_01.jpg"
+    },
+    "눈이 부시게 (2019)": {
+      "t": "190211 JTBC 월화드라마 '눈이 부시게' 제작발표회 한지민.jpg",
+      "by": "뉴스인스타",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:190211_JTBC_%EC%9B%94%ED%99%94%EB%93%9C%EB%9D%BC%EB%A7%88_%27%EB%88%88%EC%9D%B4_%EB%B6%80%EC%8B%9C%EA%B2%8C%27_%EC%A0%9C%EC%9E%91%EB%B0%9C%ED%91%9C%ED%9A%8C_%ED%95%9C%EC%A7%80%EB%AF%BC.jpg"
+    },
+    "화랑 (2016~2017)": {
+      "t": "Park Hyung-sik at Hwarang Press Conference 01.png",
+      "by": "tenasia10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Hyung-sik_at_Hwarang_Press_Conference_01.png"
+    },
+    "하나뿐인 내편 (2018~2019)": {
+      "t": "180912 KBS '하나뿐인 내편' 제작발표회 유이 (2).jpg",
+      "by": "뉴스인스타",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:180912_KBS_%27%ED%95%98%EB%82%98%EB%BF%90%EC%9D%B8_%EB%82%B4%ED%8E%B8%27_%EC%A0%9C%EC%9E%91%EB%B0%9C%ED%91%9C%ED%9A%8C_%EC%9C%A0%EC%9D%B4_%282%29.jpg"
+    },
+    "굿파트너 (2024)": {
+      "t": "Good Partner main cast.png",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Good_Partner_main_cast.png"
+    },
+    "정년이 (2024)": {
+      "t": "Shin Yeeun @ \"Jeongnyeon - The Star is Born\" press conference, 10 October 2024.png",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Shin_Yeeun_%40_%22Jeongnyeon_-_The_Star_is_Born%22_press_conference%2C_10_October_2024.png"
+    },
+    "라이프 온 마스 (2018)": {
+      "t": "OCN 드라마 '라이프 온 마스' 제작발표회 정경호.jpg",
+      "by": "dispatchsns",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:OCN_%EB%93%9C%EB%9D%BC%EB%A7%88_%27%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%98%A8_%EB%A7%88%EC%8A%A4%27_%EC%A0%9C%EC%9E%91%EB%B0%9C%ED%91%9C%ED%9A%8C_%EC%A0%95%EA%B2%BD%ED%98%B8.jpg"
+    },
+    "봄밤 (2019)": {
+      "t": "190520 MBC '봄밤' 제작발표회 한지민 (1).jpg",
+      "by": "Dispatch",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:190520_MBC_%27%EB%B4%84%EB%B0%A4%27_%EC%A0%9C%EC%9E%91%EB%B0%9C%ED%91%9C%ED%9A%8C_%ED%95%9C%EC%A7%80%EB%AF%BC_%281%29.jpg"
+    },
+    "로맨스는 별책부록 (2019)": {
+      "t": "190121 '로맨스는 별책부록' 제작발표회 이나영.jpg",
+      "by": "뉴스인스타",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:190121_%27%EB%A1%9C%EB%A7%A8%EC%8A%A4%EB%8A%94_%EB%B3%84%EC%B1%85%EB%B6%80%EB%A1%9D%27_%EC%A0%9C%EC%9E%91%EB%B0%9C%ED%91%9C%ED%9A%8C_%EC%9D%B4%EB%82%98%EC%98%81.jpg"
+    },
+    "경성크리처 시리즈 (시즌1·2)": {
+      "t": "20241025 Han Sohee at the Netflix \"Gyeongseong Creature Season 2\" production press conference interview 01.jpg",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20241025_Han_Sohee_at_the_Netflix_%22Gyeongseong_Creature_Season_2%22_production_press_conference_interview_01.jpg"
+    },
+    "이태원 클라쓰 (2020)": {
+      "t": "Itaewon class Honey Night Pocha.jpg",
+      "by": "Uricnkr",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Itaewon_class_Honey_Night_Pocha.jpg"
+    },
+    "사랑의 불시착 (2019~2020)": {
+      "t": "Crash Landing on You cast.jpg",
+      "by": "NewsInStar",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Crash_Landing_on_You_cast.jpg"
+    },
+    "모범택시 시리즈 (시즌1~3)": {
+      "t": "이제훈 Taxi Driver 2 Highlight Press Conference.png",
+      "by": "Viu Indonesia",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EC%A0%9C%ED%9B%88_Taxi_Driver_2_Highlight_Press_Conference.png"
+    },
+    "꽃보다 남자 (2009)": {
+      "t": "Ku Hye-sun at the press conference for Boys Over Flowers 077.jpg",
+      "by": "KIYOUNG KIM",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ku_Hye-sun_at_the_press_conference_for_Boys_Over_Flowers_077.jpg"
+    },
+    "구르미 그린 달빛 (2016)": {
+      "t": "Cast of Love in the Moonlight, August 2016.png",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cast_of_Love_in_the_Moonlight%2C_August_2016.png"
+    },
+    "지옥에서 온 판사 (2024)": {
+      "t": "The Judge from Hell cast.png",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Judge_from_Hell_cast.png"
+    },
+    "푸른 바다의 전설 (2016~2017)": {
+      "t": "Legend of the Blue Sea press conference.jpg",
+      "by": "tenasia10",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Legend_of_the_Blue_Sea_press_conference.jpg"
+    },
+    "각시탈 (2012)": {
+      "t": "Jin Se-yeon at the press conference of KBS2 Bridal Mask.jpg",
+      "by": "KIYOUNG KIM from Seoul, South Korea",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jin_Se-yeon_at_the_press_conference_of_KBS2_Bridal_Mask.jpg"
+    },
+    "해를 품은 달 (2012)": {
+      "t": "Kim Soo-hyun as Lee-hwon (Moon Embracing the Sun) 01.jpg",
+      "by": "Cheek To Cheek",
+      "lic": "CC BY 2.0 KR",
+      "url": "https://commons.wikimedia.org/wiki/File:Kim_Soo-hyun_as_Lee-hwon_%28Moon_Embracing_the_Sun%29_01.jpg"
+    },
+    "옥씨부인전 (2024~2025)": {
+      "t": "Lim Jiyeon press conference The Tale of Lady Ok 2024.png",
+      "by": "K-POPIT 케이팝잇",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lim_Jiyeon_press_conference_The_Tale_of_Lady_Ok_2024.png"
     }
   }
 };
